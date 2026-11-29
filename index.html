@@ -83,7 +83,7 @@ dialog::backdrop{background:rgba(60,45,30,.45)}
 .acts{display:flex;gap:8px;margin-top:8px}.acts button{flex:1}
 .mls{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.mls label{background:var(--m1);border-radius:10px;padding:6px 10px;font-size:13px;color:var(--g2);font-weight:600;display:flex;gap:6px;align-items:center}
 .mls input{accent-color:var(--g2);margin:0}
-.opts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.opts button{background:var(--m2);color:var(--g2);border:1px solid var(--bd);padding:8px 12px;font-size:14px}.opts button.on{background:var(--g2);color:#fff;border-color:var(--g2)}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.opts.opg{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:7px;margin-bottom:6px;padding:2px 2px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}.opts.opg::-webkit-scrollbar{display:none}.opts.opg.ov{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%)}.opts.opg button{flex:none;scroll-snap-align:center;white-space:nowrap;padding:8px 16px;font-size:13px;font-weight:700;border-radius:999px;box-shadow:none;letter-spacing:.1px}.opts.opg button.on{box-shadow:0 4px 10px -4px rgba(68,96,47,.55)}.opgh{display:none;font-size:11.5px;color:var(--mu);margin:0 0 10px}.opgh.on{display:block}.opts button{background:var(--m2);color:var(--g2);border:1px solid var(--bd);padding:8px 12px;font-size:14px}.opts button.on{background:var(--g2);color:#fff;border-color:var(--g2)}
 .qres{background:var(--m1);border:1px solid var(--bd);border-radius:14px;padding:10px 12px;margin:4px 0 12px;color:var(--g2)}.qres small{display:block;color:var(--mu);font-size:13px}
 #wm{position:sticky;top:env(safe-area-inset-top,0px);z-index:22;height:32px;line-height:32px;text-align:center;background:var(--m1);border-bottom:1px solid var(--bd);color:var(--g2);font-size:13px;font-weight:700;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 textarea{min-height:76px;margin:6px 0;resize:vertical}
@@ -121,7 +121,8 @@ h1{color:#6B4F33}
 .codev{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;font-size:17px;letter-spacing:2px;direction:ltr;display:inline-block;color:var(--g2)}
 .bd.dl{background:#E8EDF7;color:#44587F}.bd.nw{background:#FCEFD6;color:#9A6A1E}
 button.xs2{padding:6px 10px;font-size:12px}
-.toast{position:fixed;left:50%;bottom:calc(150px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#3a3a2c;color:#fff;padding:9px 16px;border-radius:999px;font-size:13px;z-index:300;max-width:88vw;text-align:center}
+.toast{white-space:pre-line}.hb.sx b{font-style:normal;font-family:inherit;animation:none;font-size:13px}.hb.sx{margin:8px 0 0}.svr{display:flex;justify-content:space-between;gap:10px;background:#FBF6EA;border:1px solid rgba(176,150,100,.38);border-radius:14px;padding:10px 12px;margin:0 0 8px}.svr b{display:block;font-size:14.5px;color:#43382E}.svr small{display:block;color:#6b6250;font-size:12px;line-height:1.6}.svr .svk{white-space:nowrap;font-weight:800;color:#3f5a2a;font-size:13px}.svt{background:#EEF1E1;border-radius:14px;padding:10px 12px;font-size:13px;color:#2f4a1d;font-weight:700;line-height:1.7}.sve{text-align:center;color:#6b6250;padding:22px 8px;font-size:14px}.cs-ls.sv{overflow:auto;padding:4px 14px 14px}
+.toast.terr{background:#9B2C2C}.toast{position:fixed;left:50%;bottom:calc(150px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#3a3a2c;color:#fff;padding:9px 16px;border-radius:999px;font-size:13px;z-index:300;max-width:88vw;text-align:center}
 dialog#sdlg{max-height:92vh;overflow:auto}
 .sgrp{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0;align-items:center}
 
@@ -271,9 +272,16 @@ h1{color:#3F5A2B}
 .arng input[type=number]{width:100%;margin:3px 0 0;background:#f4efe4;background-image:none;color:#3a3828;border:1px solid rgba(176,150,100,.4);border-radius:12px;padding:8px 6px;font-size:15px;text-align:center;box-shadow:none;outline:none}
 .arng input[type=number]:focus{border-color:#6F8B4E;box-shadow:0 0 0 3px rgba(94,122,62,.12)}
 .vr{margin:4px 0 10px;background:#FBF6EA;border:1px solid var(--bd);border-radius:14px;padding:10px 12px}
-.vr .vrl{font-size:12.5px;color:#6A8450;font-weight:600;line-height:1.7}
-.vr .vrv{font-size:13px;color:#3a3828;margin-top:6px;line-height:1.7}.vr .vrv b{color:#44602F}
-.vtn{display:block;width:100%;margin-top:7px;font-size:13px;padding:8px 10px;border-radius:10px;border:1px solid var(--bd);background:#FBF6EA}.vp{margin-top:6px}.vp .vpl{display:flex;justify-content:space-between;font-size:13px;gap:8px}.vp .vpl span{color:#3a3828}.vp .vpl b{color:#44602F}.vr input.vrp{width:100%;margin:4px 0 0;padding:0;background:none;border:0;box-shadow:none;accent-color:#5E7A3E;height:26px}.vr input.vrs{width:100%;margin:8px 0 0;padding:0;background:none;border:0;box-shadow:none;accent-color:#5E7A3E;height:28px}
+.vr .vrl{font-size:13px;color:#6A8450;font-weight:700;line-height:1.5}.vr .vrl b{display:block;color:#44602F;background:#EEF1E1;border-radius:12px;padding:6px 10px;font-size:12.5px;font-weight:600;margin-top:5px;line-height:1.6}.vch{display:inline-block;background:#fff;border:1px solid var(--bd);border-radius:999px;padding:3px 10px;margin:0 0 4px 5px;font-size:12px;color:#3a3828}.vch b{color:#44602F}.hnt{margin:8px 0}.hb{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(180deg,#eef4df,#dfeac8);color:#3f5a2a;border:1.5px solid #9db97a;border-radius:999px;padding:7px 14px 7px 12px;font-size:13.5px;font-weight:800;box-shadow:0 2px 6px rgba(94,122,62,.22)}.hb b{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#5E7A3E;color:#fff;font-size:15px;font-weight:800;line-height:1;font-style:italic;font-family:Georgia,serif;animation:hbp 2.4s ease-in-out infinite}.hb i{font-style:normal;font-size:12px;opacity:.8}.hb.on{background:#d5e3bb}@keyframes hbp{0%,100%{box-shadow:0 0 0 0 rgba(94,122,62,.45)}60%{box-shadow:0 0 0 7px rgba(94,122,62,0)}}.hbx{margin-top:8px;background:#f7f9ef;border:1px solid #e3e9d3;border-radius:14px;padding:10px 13px;font-size:12.5px;line-height:1.8;color:#55604a}.mtall{grid-column:1/-1;flex-direction:row!important;justify-content:center;gap:10px!important;padding:11px 10px!important}.mtall .mt2i{font-size:20px}.mtall small{margin-right:4px}.mt2w{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 12px}.mt2{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 4px 8px;border-radius:18px;background:#fff;border:1.5px solid var(--bd);color:var(--tx);box-shadow:0 2px 8px rgba(120,90,50,.07);transition:.15s}.mt2 b{font-size:13.5px}.mt2i{font-size:22px;line-height:1}.mt2k{font-size:12px;color:var(--mu)}.mt2b{display:block;width:78%;height:5px;border-radius:9px;background:#eee7d3;overflow:hidden;margin-top:2px}.mt2b u{display:block;height:100%;background:linear-gradient(90deg,#8aa86a,#5E7A3E);border-radius:9px}.mt2 small{font-size:11px;color:var(--mu)}.mt2.on{background:linear-gradient(180deg,#5f7d41,#4a6a33);color:#fff;border-color:#4a6a33;box-shadow:0 6px 16px rgba(74,106,51,.35);transform:translateY(-2px)}.mt2.on .mt2k,.mt2.on small{color:#e6efd6}.mt2.on .mt2b{background:rgba(255,255,255,.28)}.mt2.on .mt2b u{background:#f3dc8f}
+.mc2{background:#fff;border:1px solid var(--bd);border-radius:24px;padding:16px 14px 10px;box-shadow:0 6px 20px rgba(120,90,50,.09)}.mc2h{display:flex;justify-content:space-between;align-items:center;gap:10px}.mc2n{display:flex;align-items:center;gap:12px}.mc2i{width:50px;height:50px;border-radius:16px;background:#f3ecd8;display:flex;align-items:center;justify-content:center;font-size:27px}.mc2n b{font-size:20px;display:block}.mc2n small{color:var(--mu);font-size:12px}.mc2k{text-align:left}.mc2k b{font-size:28px;color:#44602F;display:block;line-height:1}.mc2k small{color:var(--mu);font-size:12px}
+.mc2m{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 10px}.mc2m span{text-align:center;border-radius:12px;padding:6px 2px;font-size:11.5px;color:#5b5742}.mc2m b{display:block;font-size:15px}.mc2m .c1{background:#f6ebd5}.mc2m .c2{background:#f8e2de}.mc2m .c3{background:#f1efcf}.mc2m .c4{background:#e3ecd6}
+.mc2l{display:flex;flex-direction:column;gap:8px}.mi2{border:1px solid #eadfc6;background:#fffdf8;border-radius:16px;padding:10px 12px}.mi2t b{font-size:14.5px}.mi2t small{display:block;color:var(--mu);font-size:11.5px;line-height:1.6;margin-top:2px}.mi2m{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0}.mi2m span{background:#f5f1e3;border-radius:999px;padding:2px 9px;font-size:11.5px;color:#5b5742}.mi2m b{color:#44602F}.mi2c{display:flex;align-items:center;gap:8px}.mi2c .mvs{flex:1;min-width:0;font-size:12.5px;padding:7px 8px;border-radius:12px}.mc2e{color:var(--mu);font-size:13px;padding:14px 4px;text-align:center}
+.gmv{display:flex;flex-direction:column;gap:5px;align-self:flex-start;margin:2px 8px 0}.gmv button{width:32px;height:30px;border-radius:10px;background:#EEF1E1;color:#44602F;border:1px solid #d3dcc0;padding:0;font-size:12px;box-shadow:none}.gmv button:disabled{opacity:.35}
+.ms2{background:#fff;border:1px solid var(--bd);border-radius:22px;padding:12px 12px 6px;margin-top:12px;box-shadow:0 4px 14px rgba(120,90,50,.07)}.ms2h{font-weight:800;font-size:15px;color:#44602F;margin:2px 4px 8px}.ms2 table{width:100%;border-collapse:separate;border-spacing:0 6px}.ms2 tr{cursor:pointer}.ms2 th{width:74px;text-align:right;vertical-align:top;font-size:13px;font-weight:800;padding:9px 10px;background:#f3ecd8;border-radius:0 14px 14px 0;white-space:nowrap}.ms2 th span{margin-left:5px}.ms2 td{padding:7px 10px;background:#fbf8ef;border-radius:14px 0 0 14px;line-height:2}.ms2 td i{display:inline-block;font-style:normal;font-size:12px;background:#fff;border:1px solid #e6dcc3;border-radius:999px;padding:0 9px;margin:0 0 3px 4px;color:#4a4636}.ms2 td em{color:var(--mu);font-style:normal}.ms2 tr.on th{background:#5f7d41;color:#fff}.ms2 tr.on td{background:#eef3e1}
+.mtb{table-layout:fixed;width:100%;min-width:0!important}.mtb td,.mtb th{white-space:normal!important;padding-left:2px;padding-right:2px}.mtb th:not(:first-child),.mtb td:not(:first-child){width:15%;text-align:center}.mtb .mh2 td{background:#f3ecd8;font-weight:700;padding:9px 6px;border-top:6px solid #fff}.mtb .mh2 td.mn{border-radius:0 12px 0 0}.mtb .mh2 td:last-child{border-radius:12px 0 0 0}.mtb .mh2 td.kcal{color:#44602F}.mtb .mi3 td{background:#fbf8ef;font-size:12.5px;line-height:1.9;color:#4a4636;padding:8px 12px 10px;text-align:right!important;border-radius:0 0 12px 12px}.mtb .mi3 .ni{display:inline-block}.mtb .mi3 u{text-decoration:none;color:#a8b88c;margin:0 3px}
+.vnote{font-size:11.5px;color:var(--mu);margin-top:2px}.gpt{display:flex;width:100%;justify-content:space-between;align-items:center;margin-top:10px;padding:9px 12px;border-radius:12px;border:1px dashed #b9c7a3;background:#F3F6EA;color:#44602F;font-size:13px;font-weight:700}.gpl{margin-top:4px}
+.vr .vrv{margin-top:8px;line-height:1.9}.vr .vrv b{color:#44602F}
+.vtn{display:block;width:100%;margin-top:7px;font-size:13px;padding:8px 10px;border-radius:10px;border:1px solid var(--bd);background:#FBF6EA}.vp{margin-top:0;padding:7px 0;border-bottom:1px dashed #e4dcc6}.vp:last-child{border-bottom:0}.vp .vpl{display:flex;justify-content:space-between;font-size:13px;gap:8px}.vp .vpl span{color:#3a3828}.vp .vpl b{color:#44602F}.vr input.vrp{width:100%;margin:2px 0 0;padding:0;background:none;border:0;box-shadow:none;accent-color:#5E7A3E;height:26px}.vr input.vrs{width:100%;margin:6px 0 0;padding:0;background:none;border:0;box-shadow:none;accent-color:#5E7A3E;height:26px}
 /* macro editing */
 .amac{margin:4px 0 6px}.amac>.f{margin:8px 0 8px;font-size:13.5px;font-weight:700;color:#44602F;line-height:1.7}
 .amac .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -317,7 +325,7 @@ h1{color:#3F5A2B}
 .del.ed{color:var(--g2);font-size:13px;font-weight:700;border:1px solid var(--g2);border-radius:999px;padding:4px 10px}
 .tya .del{font-size:13px}
 .mpk{margin:-2px 0 12px}
-.mpk .mrow{display:flex;gap:8px}
+.mpk .mrow{display:flex;gap:8px}.mpk .mrow+.mrow{margin-top:8px}
 .mpk .msel{flex:1;display:flex;align-items:center;justify-content:space-between;gap:6px;background:#F6EEDF;border:1px solid rgba(176,150,100,.38);border-radius:12px;padding:11px 12px;font:inherit;font-size:14px;font-weight:600;color:#5B5A44;cursor:pointer;box-shadow:none;text-align:right;touch-action:manipulation}
 .mpk .msel i{font-style:normal;color:var(--g2);font-size:13px;transition:transform .2s}
 .mpk .msel.open i{transform:rotate(180deg)}
@@ -331,7 +339,7 @@ h1{color:#3F5A2B}
 .xcr{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px dashed rgba(176,150,100,.35)}
 .xcr .xcn{flex:1;min-width:0;font-size:13.5px;font-weight:700;color:#3a3828;line-height:1.5}.xcr .xcn b{display:inline-block;min-width:42px;text-align:center;background:#EEF1E0;color:#44602F;border-radius:8px;padding:1px 6px;margin-left:6px;font-size:13px}.xcr .xcn small{display:block;font-weight:500;font-size:11.5px;color:var(--mu)}
 .xcr .xcq{display:flex;align-items:center;gap:6px}.xcr .xcq button{width:34px;height:34px;padding:0;font-size:18px;line-height:1;border-radius:10px;background:linear-gradient(180deg,#FFFDF8,#F5ECDA);color:var(--g2);border:1px solid var(--bd);box-shadow:none}.xcr .xcq .cv{min-width:34px;text-align:center;font-size:15px}.xcr.on .xcv{color:#44602F}
-.cadj{margin-top:10px}.cadj .f{font-size:12.5px;font-weight:700;color:#44602F;margin-bottom:4px}
+.oxl{margin:-2px 0 8px}.oxb{background:none;border:0;padding:2px 0;font:inherit;font-size:12.5px;font-weight:700;color:#5E7E3F;cursor:pointer;text-decoration:underline dotted}.oex{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-2px 0 10px;padding:8px 10px;background:#F1F5E8;border:1px dashed #B9CBA0;border-radius:12px;font-size:12.5px;color:#44602F;font-weight:700}.oex span{width:100%}.oex label{display:flex;flex-direction:column;align-items:stretch;gap:4px;flex:1;min-width:70px}.oex input{width:100%;min-width:48px;padding:6px 6px;border:1px solid #CFD8BF;border-radius:9px;font:inherit;text-align:center;background:#fff}.oex em{font-style:normal;font-weight:400;opacity:.75}.cadj{margin-top:10px}.cadj .f{font-size:12.5px;font-weight:700;color:#44602F;margin-bottom:4px}
 
 .wat .wh{display:flex;align-items:center;gap:10px;margin-bottom:6px}.wat .wh h2{margin:0}.wat .wh small{color:var(--mu);font-size:12.5px}
 .wat .wi{width:40px;height:40px;border-radius:14px;background:linear-gradient(180deg,#E3F1F8,#CFE5F1);display:flex;align-items:center;justify-content:center;flex:none}.wat .wi svg{width:22px;height:22px;fill:#3E8DB5}
@@ -393,7 +401,7 @@ h1{color:#3F5A2B}
  <h2 id="a-t2">إضافة صنف جديد</h2>
  <label class="f">اسم الصنف<input id="a-n" placeholder="مثال: خبز صاج"></label>
  <label class="f">معيار الحصة الواحدة (يحدده الأدمن فقط)<input id="a-d" placeholder="مثال: ½ كوب / 30 غم"></label>
- <div class="mpk" id="a-pick"><div class="mrow"><button type="button" class="msel" data-t="u"><span>اختاري كوباً أو ملعقة</span><i>▾</i></button><button type="button" class="msel" data-t="g"><span>اختاري الغرامات</span><i>▾</i></button></div><div class="mbox" data-g="u"></div><div class="mbox" data-g="g"></div></div>
+ <div class="f" id="a-vn" style="display:none;background:#eaf0e1;border-radius:12px;padding:10px 12px;margin:6px 0"></div><div class="mpk" id="a-pick"><div class="mrow"><button type="button" class="msel" data-t="u"><span>اختاري كوباً أو ملعقة</span><i>▾</i></button><button type="button" class="msel" data-t="g"><span>اختاري الغرامات</span><i>▾</i></button></div><div class="mrow"><button type="button" class="msel" data-t="p"><span>اختاري عدد الحبات</span><i>▾</i></button><button type="button" class="msel" data-t="s"><span>الحجم (صغيرة / متوسطة / كبيرة)</span><i>▾</i></button></div><div class="mbox" data-g="u"></div><div class="mbox" data-g="g"></div><div class="mbox" data-g="p"></div><div class="mbox" data-g="s"></div></div>
  <div class="g2"><label class="f">المجموعة<select id="a-g"></select></label><label class="f" id="a-tl">النوع<select id="a-ty"></select></label></div>
  <label class="rtg"><input type="checkbox" id="a-rt"> <span>قيمة متغيرة (نطاق من – إلى)</span></label>
  <div class="arng hide" id="a-rg"><div class="mh">للأصناف ذات القيم غير الثابتة: يُحدَّد النطاق هنا، ثم تضبط المستخدمة القيمة الدقيقة داخله من الصفحة الرئيسية.</div>
@@ -402,7 +410,7 @@ h1{color:#3F5A2B}
   <div class="rrow"><b>دهون (غم)</b><label>من<input id="a-fn" type="number" inputmode="decimal" min="0" step="0.5"></label><label>إلى<input id="a-fx" type="number" inputmode="decimal" min="0" step="0.5"></label></div>
   <label class="f" style="margin-top:8px">القيمة الافتراضية<select id="a-rd"><option value="mid">المنتصف</option><option value="min">الحد الأدنى</option></select></label>
   <div class="mh">البروتين والدهون اختياريان، والكارب يُحسب تلقائياً من المتبقي.</div></div>
-<div class="amac" id="a-fx2"><div class="f">طريقة إدخال القيم الغذائية للحصة الواحدة (اختياري)</div><div class="amd" id="a-mode"><button type="button" data-m="cmp" class="on">بالحصص (تركيب الحصص)</button><button type="button" data-m="man">يدوي بالغم</button></div><div id="a-cmp"><div class="mh">حددي كم حصة من كل مجموعة يتكوّن منها الصنف (½ ، 1 ، 1½ ، 2 …)؛ تُحسب السعرات والماكروز تلقائياً وتُخصم الحصص من رصيد كل مجموعة. اتركيها كلها صفراً ليبقى الصنف بقيم مجموعته القياسية.</div><div id="a-crows"></div><div class="cadj"><div class="f">تعديل إضافي اختياري بالغم (يُضاف على مجموع الحصص — الافتراضي 0)</div><div class="g3"><label>كارب (غم)<input id="a-xc" type="number" inputmode="decimal" step="0.5" placeholder="0"></label><label>بروتين (غم)<input id="a-xp" type="number" inputmode="decimal" step="0.5" placeholder="0"></label><label>دهون (غم)<input id="a-xf" type="number" inputmode="decimal" step="0.5" placeholder="0"></label></div></div><div class="mk" id="a-cpv"></div></div> <div id="a-man"><div class="f">تخصيص قيم الحصة الواحدة (اختياري — للسكريات والأكلات المركبة)</div><div class="g3"><label>كارب (غم)<input id="a-mc" type="number" inputmode="decimal" min="0" step="0.5"></label><label>بروتين (غم)<input id="a-mp" type="number" inputmode="decimal" min="0" step="0.5"></label><label>دهون (غم)<input id="a-mf" type="number" inputmode="decimal" min="0" step="0.5"></label></div><div class="mk" id="a-mk"></div><div class="mh">اتركيها فارغة ليأخذ الصنف القيم القياسية لمجموعته ونوعه.</div></div></div>
+<div class="amac" id="a-fx2"><div class="f">طريقة إدخال القيم الغذائية للحصة الواحدة (اختياري)</div><div class="amd" id="a-mode"><button type="button" data-m="cmp" class="on">بالحصص (تركيب الحصص)</button><button type="button" data-m="man">يدوي بالغم</button></div><div id="a-cmp"><div class="hnt"><button type="button" class="hb" onclick="this.nextElementSibling.classList.toggle('hide')"><b>i</b><span>تعليمات — اضغطي للعرض</span><i>▾</i></button><div class="hbx hide">حددي كم حصة من كل مجموعة يتكوّن منها الصنف (½ ، 1 ، 1½ ، 2 …)؛ تُحسب السعرات والماكروز تلقائياً وتُخصم الحصص من رصيد كل مجموعة. اتركيها كلها صفراً ليبقى الصنف بقيم مجموعته القياسية.</div></div><div id="a-crows"></div><div class="cadj"><div class="f">تعديل إضافي اختياري بالغم (يُضاف على مجموع الحصص — الافتراضي 0)</div><div class="g3"><label>كارب (غم)<input id="a-xc" type="number" inputmode="decimal" step="0.5" placeholder="0"></label><label>بروتين (غم)<input id="a-xp" type="number" inputmode="decimal" step="0.5" placeholder="0"></label><label>دهون (غم)<input id="a-xf" type="number" inputmode="decimal" step="0.5" placeholder="0"></label></div></div><div class="mk" id="a-cpv"></div></div> <div id="a-man"><div class="f">تخصيص قيم الحصة الواحدة (اختياري — للسكريات والأكلات المركبة)</div><div class="g3"><label>كارب (غم)<input id="a-mc" type="number" inputmode="decimal" min="0" step="0.5"></label><label>بروتين (غم)<input id="a-mp" type="number" inputmode="decimal" min="0" step="0.5"></label><label>دهون (غم)<input id="a-mf" type="number" inputmode="decimal" min="0" step="0.5"></label></div><div class="mk" id="a-mk"></div><div class="mh">اتركيها فارغة ليأخذ الصنف القيم القياسية لمجموعته ونوعه.</div></div></div>
  <div class="err" id="a-e"></div>
  <div class="acts"><button id="a-ok">حفظ الصنف</button><button class="s" id="a-no">إلغاء</button></div>
 </dialog>
@@ -429,7 +437,7 @@ const BUILD=35;
 // ===== الربط السحابي (Supabase): المفتاح العام (publishable) مصمَّم ليكون ظاهراً؛ الحماية الفعلية عبر RLS والدوال في ملف SQL =====
 const SB_URL='https://bpjinzwjaetglmmrryoq.supabase.co',SB_KEY='sb_publishable_B0XwBrdky6rfY83VDc-4IA_NyMDtCCz';
 let ADM_PASS='';try{ADM_PASS=sessionStorage.getItem('miqdar_adm')||''}catch(e){}
-let loginMsg='',cloudMsg='',cloudOk=0,cloudReady=false,pubT=null,lastSig='',admLogs=null,admBusy=false;
+let loginMsg='',cloudMsg='',cloudOk=0,cloudReady=false,pubT=null,pubRT=null,pubFail=0,lastSig='',admLogs=null,admBusy=false;
 /* ====== بداية كتلة النسخ (تُستبدل كاملةً بالنص الناتج من الإدارة ← تجهيز القائمة للنسخ داخل الكود) ====== */
 // رقم النسخة المرجعية للأصناف: كل رقم أحدث من المخزّن على جهاز الطالبة ينظّف أصنافها/مجموعاتها القديمة تلقائياً
 const CATALOG_VER=0;
@@ -445,20 +453,30 @@ const HIDDEN_FOODS=[];
 const EXTRA_GROUPS={groups:[],types:[]};
 /* ====== نهاية كتلة النسخ ====== */
 const EXTRA=EXTRA_FOODS.map((f,i)=>Object.assign({t:''},f,{id:f.id||'x'+i}));
-function applyCfg(c){(c.groups||[]).forEach(x=>{if(!GR[x.key])GR[x.key]={n:x.n,i:x.i||'🍽️',k:+x.k||0,c:+x.c||0,p:+x.p||0,f:+x.f||0};if(x.rg)GR[x.key].rg=x.rg});
- (c.types||[]).forEach(t=>{const G=GR[t.g];if(!G)return;if(t.del){if(G.ty){delete G.ty[t.key];if(!Object.keys(G.ty).length)delete G.ty}return}if(!G.ty)G.ty={base:['عام',G.k,G.c,G.p,G.f,G.rg]};G.ty[t.key]=[t.n,+t.k||0,+t.c||0,+t.p||0,+t.f||0,t.rg]})}
+function ordGR(order){const cur=Object.keys(GR),seq=order.filter(k=>GR[k]).concat(cur.filter(k=>order.indexOf(k)<0)),cp={};seq.forEach(k=>cp[k]=GR[k]);cur.forEach(k=>delete GR[k]);Object.assign(GR,cp)}
+function applyCfg(c){applyCfg0(c);if(c&&c.order&&c.order.length)ordGR(c.order)}
+function applyCfg0(c){(c.groups||[]).forEach(x=>{if(!GR[x.key])GR[x.key]={n:x.n,i:x.i||'🍽️',k:+x.k||0,c:+x.c||0,p:+x.p||0,f:+x.f||0};if(x.rg)GR[x.key].rg=x.rg});
+ (c.types||[]).forEach(t=>{const G=GR[t.g];if(!G||t.g==='veg')return;if(t.del){if(G.ty){delete G.ty[t.key];if(!Object.keys(G.ty).length)delete G.ty}return}if(!G.ty)G.ty={base:['عام',G.k,G.c,G.p,G.f,G.rg]};G.ty[t.key]=[t.n,+t.k||0,+t.c||0,+t.p||0,+t.f||0,t.rg]})}
 const g0b=(g,k)=>{try{const b=JSON.parse(GR0)[g];return !!(b&&b.ty&&b.ty[k])}catch(e){return false}};
 function rebuildGR(){const b=JSON.parse(GR0);Object.keys(GR).forEach(k=>delete GR[k]);Object.assign(GR,b);applyCfg(EXTRA_GROUPS);applyCfg(A.cfg)}
 // مجموعات البدائل الغذائية (قيم الحصة الواحدة): [الاسم، سعرات، كارب، بروتين، دهون]
 const GR={
  starch:{n:'النشويات',i:'🍞',k:80,c:15,p:3,f:1},
- veg:{n:'الخضار',i:'🥬',k:25,c:5,p:2,f:0},
+ veg:{n:'الخضار',i:'🥬',k:25,c:5,p:2,f:0,ty:{vc:['½ كوب خضروات مطبوخة',25,5,2,0],vj:['½ كوب عصير خضروات',25,5,2,0],vr:['1 كوب خضروات طازجة',25,5,2,0]}},
  fruit:{n:'الفواكه',i:'🍎',k:60,c:15,p:0,f:0},
  milk:{n:'الحليب',i:'🥛',ty:{skim:['خالي الدسم',80,12,8,0],low:['قليل الدسم',125,12,8,5],full:['كامل الدسم',150,12,8,8]}},
  meat:{n:'اللحوم وبدائلها',i:'🍗',ty:{lean:['قليلة الدهون',55,0,7,3],med:['متوسطة الدهون',75,0,7,5],high:['عالية الدهون',100,0,7,8]}},
  fat:{n:'الدهون',i:'🫒',k:45,c:0,p:0,f:5},
- free:{n:'الأطعمة الحرة',i:'🍃',k:0,c:0,p:0,f:0}
+ free:{n:'الأطعمة الحرة',i:'🍃',k:0,c:0,p:0,f:0},
+ main:{n:'الأطباق الرئيسية',i:'🍲',k:0,c:0,p:0,f:0,nv:1,ty:{mn:['المنسف',0,0,0,0],rc:['أطباق الرز',0,0,0,0],mh:['المحاشي',0,0,0,0],gr:['أطباق الحبوب الرئيسية',0,0,0,0],ch:['صواني الدجاج',0,0,0,0],lb:['أطباق اللبن',0,0,0,0],bq:['أطباق البقلاء',0,0,0,0]}},
+ sweet:{n:'الحلويات',i:'🍰',k:0,c:0,p:0,f:0,nv:1},
+ appt:{n:'المقبلات',i:'🥙',k:0,c:0,p:0,f:0,nv:1},
+ fast:{n:'الوجبات السريعة',i:'🍔',k:0,c:0,p:0,f:0,nv:1}
 };
+const COMPG=['main','sweet','appt'];let compOpen=true;let hintOpen={};
+function hintBox(k,html){const o=!!hintOpen[k];return `<div class="hnt"><button type="button" class="hb${o?' on':''}" data-act="hint" data-k="${k}" aria-label="تعليمات"><b>i</b><span>${o?'إخفاء التعليمات':'تعليمات — اضغطي للعرض'}</span><i>${o?'▴':'▾'}</i></button>${o?`<div class="hbx">${html}</div>`:''}</div>`}
+function homeGroups(per){const ks=Object.keys(GR),cg=ks.filter(g=>COMPG.indexOf(g)>=0);let h='',done=false;ks.forEach(g=>{if(COMPG.indexOf(g)<0){h+=gcard(g,per[g]);return}if(done)return;done=true;h+=`<div class="gc" style="border:2px solid var(--g1,#4f6b3a);padding:0 10px 4px;background:#f6f3e8"><button class="gh" data-act="comp" style="padding:14px 6px"><span class="ic">🍽️</span><span class="gn"><b>الأطعمة المركبة</b><div class="pls"><small>الأطباق الرئيسية • الحلويات • المقبلات</small></div></span><span class="gt"><b>${compOpen?'▾':'◂'}</b></span></button>${compOpen?cg.map(x=>gcard(x,per[x])).join(''):''}</div>`});return h}
+const VEGD='½ كوب مطبوخ / 1 كوب نيء';
 const BASE=[
 ['starch','','ربع رغيف خبز عربي','¼ رغيف'],['starch','','شريحة خبز توست','1 شريحة'],['starch','','أرز مطبوخ','⅓ كوب'],['starch','','شوفان مطبوخ','½ كوب'],
 ['starch','','فول مدمس / عدس / حمص مطبوخ','½ كوب'],['starch','','بطاطس مسلوقة','حبة صغيرة (90 غم)'],['starch','','معكرونة مطبوخة','⅓ كوب'],['starch','','ذرة','½ كوب'],
@@ -470,7 +488,8 @@ const BASE=[
 ['fat','','زيت زيتون / سمن / زبدة','1 ملعقة صغيرة'],['fat','','لوز','6 حبات'],['fat','','طحينة','2 ملعقة صغيرة'],['fat','','أفوكادو','⅛ حبة'],['fat','','زيتون','8–10 حبات'],['fat','','فول سوداني','10 حبات'],['veg','','عصير خضروات','½ كوب'],
 ['starch','','خبز الطابون كبير (حصاوي، قطر 47 سم)','\u20661/12\u2069 رغيف'],
 ['free','','شاي / قهوة بدون سكر','غير محدد'],['free','','ماء / ماء بالنكهات خالٍ من السكر','غير محدد'],['free','','ليمون / خل','غير محدد'],['free','','أعشاب وتوابل','غير محدد'],
-['free','','مشروب غازي دايت (خالٍ من السكر)','غير محدد'],['free','','مرق خالٍ من الدسم','غير محدد'],['free','','خردل','1 ملعقة صغيرة'],['free','','جيلي دايت (خالٍ من السكر)','½ كوب']
+['free','','مشروب غازي دايت (خالٍ من السكر)','غير محدد'],['free','','مرق خالٍ من الدسم','غير محدد'],['free','','خردل','1 ملعقة صغيرة'],['free','','جيلي دايت (خالٍ من السكر)','½ كوب'],
+['veg','','كوسا',VEGD],['veg','','خيار',VEGD],['veg','','باذنجان',VEGD],['veg','','جزر',VEGD],['veg','','فلفل رومي',VEGD],['veg','','ملفوف',VEGD],['veg','','خس',VEGD],['veg','','سبانخ',VEGD],['veg','','فاصوليا خضراء',VEGD],['veg','','بامية',VEGD],['veg','','بصل',VEGD],['veg','','ملوخية',VEGD],['veg','','لفت',VEGD],['veg','','فجل',VEGD],['veg','','قرع (يقطين)',VEGD],['veg','','جرجير',VEGD],['veg','','كرفس',VEGD],['veg','','فطر (مشروم)',VEGD],['veg','','هليون',VEGD]
 ].map((a,i)=>({id:'b'+i,g:a[0],t:a[1],name:a[2],d:a[3]}));
 const COL=['#047857','#10B981','#34D399','#86EFAC'];
 const $=s=>document.querySelector(s),R=Math.round;
@@ -509,7 +528,7 @@ function loadA(){let d=null;try{d=JSON.parse(lsGet(AK))}catch(e){}
  return d}
 const findU=u=>A.users.find(x=>nz(x.user)===nz(u));
 const isAdm=()=>{const m=who();return !!(m&&m.admin)};
-function saveA(){try{lsSet(AK,JSON.stringify(A))}catch(e){}if(cloudReady&&A.sess==='admin'&&ADM_PASS&&can('foods')&&catSig()!==lastSig)schedPub()}
+function saveA(){try{lsSet(AK,JSON.stringify(A))}catch(e){}if(A.sess==='admin'&&ADM_PASS&&can('foods')){if(cloudReady){if(catSig()!==lastSig)schedPub()}else if(A.pubSig&&catSig()!==A.pubSig)toast('⚠️ لم يتصل التطبيق بقاعدة البيانات بعد؛ التعديل محفوظ على هذا الجهاز وسيُرفع تلقائياً عند الاتصال',4500,1)}}
 function devId(){let d='';try{d=lsGet('wajbati_dev_v1')||''}catch(e){}if(!d){d='d'+Array.from(crypto.getRandomValues(new Uint8Array(9)),n=>n.toString(36).padStart(2,'0')).join('')+Date.now().toString(36);try{lsSet('wajbati_dev_v1',d)}catch(e){}}return d}
 const NDEV='هذا الكود وصل إلى الحد الأقصى (جهازان). إذا غيّرتِ جهازك فتواصلي مع الأدمن لفك الارتباط.';
 const NA='عذراً، هذا الحساب غير مصرّح له بالدخول';
@@ -536,9 +555,10 @@ function cat2ov(cat){const gs=(cat&&cat.groups)||[],fs=(cat&&cat.foods)||[];if(!
   if(!b||JSON.stringify(rgc)!==JSON.stringify(b.rg||null)){const o={key:g.key,n:g.name,i:g.icon,k:+g.kcal||0,c:+g.carb||0,p:+g.prot||0,f:+g.fat||0};if(rgc)o.rg=rgc;cfg.groups.push(o)}
   if(b&&b.ty)Object.keys(b.ty).forEach(bk=>{if(bk!=='base'&&!(g.types&&g.types[bk]))cfg.types.push({g:g.key,key:bk,del:true})});
   Object.entries(g.types||{}).forEach(([tk,a])=>{const bt=b&&b.ty&&b.ty[tk];if(bt&&JSON.stringify(trimA(bt))===JSON.stringify(trimA(a)))return;const t={g:g.key,key:tk,n:a[0],k:a[1],c:a[2],p:a[3],f:a[4]};if(a[5])t.rg=a[5];cfg.types.push(t)})});
+ {const ord=gs.map((g,ix)=>[g,ix]).sort((a,b)=>((a[0].sort_order??1e9)-(b[0].sort_order??1e9))||(a[1]-b[1])).map(x=>x[0].key),def=Object.keys(g0).filter(k=>ord.includes(k)).concat(ord.filter(k=>!g0[k]));if(JSON.stringify(ord)!==JSON.stringify(def))cfg.order=ord}
  fs.forEach(f=>{if(!f||!f.id)return;seen.add(f.id);const o={id:f.id,g:f.grp,t:f.typ||'',name:f.name,d:f.descr||''};if(f.mac)o.mac=f.mac;if(f.rng)o.rng=f.rng;const b=base.get(f.id);if(b&&sameF(b,o))return;o.custom=true;foods.push(o)});
  return{foods,hidden:[...base.keys()].filter(id=>!seen.has(id)),cfg}}
-const ovEmpty=o=>!o.foods.length&&!o.hidden.length&&!o.cfg.groups.length&&!o.cfg.types.length;
+const ovEmpty=o=>!o.foods.length&&!o.hidden.length&&!o.cfg.groups.length&&!o.cfg.types.length&&!(o.cfg.order&&o.cfg.order.length);
 function applyOv(o){A.foods=o.foods;A.hidden=o.hidden;A.cfg=o.cfg;rebuildGR()}
 function ov2cat(){const g0=JSON.parse(GR0);
  return{groups:Object.entries(GR).map(([k,G],i)=>({key:k,name:G.n,icon:G.i||'🍽️',kcal:G.k||0,carb:G.c||0,prot:G.p||0,fat:G.f||0,rg:G.rg||null,types:G.ty?Object.fromEntries(Object.entries(G.ty).filter(([tk])=>tk!=='base').map(([tk,a])=>[tk,trimA(a)])):{},sort_order:i,is_base:!!g0[k]})),
@@ -548,9 +568,13 @@ function cloudSet(m,ok){cloudMsg=m;cloudOk=ok;const e=document.getElementById('c
 function schedPub(){clearTimeout(pubT);pubT=setTimeout(pubNow,700);cloudSet('⏳ جارٍ الحفظ في السحابة…',1)}
 async function pubNow(){if(A.sess!=='admin'||!ADM_PASS)return;const sig=catSig();
  try{const c=ov2cat(),r=await rpc('admin_publish_catalog',{p_admin:ADM_PASS,p_groups:c.groups,p_foods:c.foods});
-  if(r&&r.ok){lastSig=sig;A.cloudInit=true;try{lsSet(AK,JSON.stringify(A))}catch(e){}cloudSet('☁️ تم حفظ التعديلات في السحابة ('+r.foods+' صنف، '+r.groups+' مجموعات) وتظهر لكل المستخدمات.',1)}
-  else cloudSet('تعذّر الحفظ في السحابة: '+(ERRM[r&&r.err]||(r&&r.err)||'خطأ'),0)}
- catch(x){cloudSet('تعذّر الاتصال بالسحابة؛ لم يُحفظ آخر تعديل. سيُعاد الحفظ عند التعديل التالي.',0)}}
+  if(r&&r.ok){lastSig=sig;A.pubSig=sig;A.cloudInit=true;pubFail=0;clearTimeout(pubRT);try{lsSet(AK,JSON.stringify(A))}catch(e){}cloudSet('☁️ تم حفظ التعديلات في السحابة ('+r.foods+' صنف، '+r.groups+' مجموعات) وتظهر لكل المستخدمات.',1);
+   if(+r.foods!==c.foods.length||+r.groups!==c.groups.length)toast('⚠️ تم الحفظ لكن العدد المحفوظ ('+r.foods+') يختلف عن المُرسل ('+c.foods.length+'). راجعي الأصناف.',5200,1);
+   else toast('✅ تم الحفظ في قاعدة البيانات ('+r.foods+' صنف)',2600)}
+  else pubErr('تعذّر الحفظ في قاعدة البيانات: '+(ERRM[r&&r.err]||(r&&r.err)||'خطأ غير معروف'))}
+ catch(x){pubErr('تعذّر الاتصال بقاعدة البيانات؛ لم يُحفظ آخر تعديل. ستُعاد المحاولة تلقائياً'+(x&&x.message?' ('+x.message+')':''))}}
+function pubErr(m){cloudSet('⚠️ '+m,0);toast('❌ '+m,5500,1);clearTimeout(pubRT);if(++pubFail<=6)pubRT=setTimeout(()=>{if(cloudReady&&A.sess==='admin'&&ADM_PASS&&catSig()!==lastSig)pubNow()},Math.min(60000,8000*pubFail))}
+window.addEventListener('online',()=>{if(cloudReady&&A.sess==='admin'&&ADM_PASS&&can('foods')&&catSig()!==lastSig){pubFail=0;schedPub()}});
 const subToU=x=>mkU({id:x.id,name:x.name,phone:x.phone,user:x.code,pass:x.code,active:x.active,dev:x.device_id||'',dev2:x.device_id2||'',devAt:x.device_bound_at?Date.parse(x.device_bound_at):0,exp:x.expires_at?Date.parse(x.expires_at):0,months:x.months,td:x.trial_days||0,mig:true});
 async function admRefresh(){const own=isOwner(),[r,q,z]=await Promise.all([rpc('admin_list_subs',{p_admin:ADM_PASS}),rpc('admin_list_requests',{p_admin:ADM_PASS}).catch(()=>({__x:1})),own?rpc('admin_sub_list',{p_admin:ADM_PASS}).catch(()=>null):Promise.resolve(null)]);
  const pz=can('codes')?await rpc('admin_promo_list',{p_admin:ADM_PASS}).catch(()=>null):null;if(pz&&pz.ok)promos=pz.promos||[];
@@ -560,7 +584,8 @@ async function adminSync(){if(!ADM_PASS)return;
  try{const j=await rpc('admin_login',{p_admin:ADM_PASS});if(j&&j.ok){A.perms=j.perms||{};A.sname=j.name||'';A.role=j.role;saveA()}else if(j&&j.err&&j.err!=='locked'){stfOut(j.err);return}}catch(e){}
  try{const c=await rpc('admin_get_catalog',{p_admin:ADM_PASS});if(!c||!c.ok){cloudSet('تعذّر قراءة السحابة: '+(ERRM[c&&c.err]||''),0);return}
   const had=!!((A.foods||[]).length||(A.hidden||[]).length||((A.cfg.groups||[]).length+(A.cfg.types||[]).length)),ov=cat2ov(c);
-  if(ov&&!(ovEmpty(ov)&&had&&!A.cloudInit)){applyOv(ov);lastSig=catSig();A.cloudInit=true;cloudReady=true;try{lsSet(AK,JSON.stringify(A))}catch(e){}cloudSet('☁️ متصل بالسحابة: الأصناف والمجموعات مطابقة لقاعدة البيانات.',1)}
+  if(ov&&had&&A.pubSig&&A.pubSig!==catSig()&&can('foods')){cloudReady=true;lastSig='';cloudSet('⏳ رفع تعديلات سابقة لم تُحفظ في قاعدة البيانات…',1);toast('⏳ رفع تعديلات سابقة لم تُحفظ بعد…',3200);schedPub();await admRefresh();if(page==='adm')rr();return}
+  if(ov&&!(ovEmpty(ov)&&had&&!A.cloudInit)){applyOv(ov);lastSig=catSig();A.pubSig=lastSig;A.cloudInit=true;cloudReady=true;try{lsSet(AK,JSON.stringify(A))}catch(e){}cloudSet('☁️ متصل بالسحابة: الأصناف والمجموعات مطابقة لقاعدة البيانات.',1)}
   else{cloudReady=true;lastSig='';if(can('foods')){cloudSet('⏳ رفع أصنافك المحلية إلى السحابة لأول مرة…',1);schedPub()}else cloudSet('☁️ متصل بالسحابة.',1)}
   await admRefresh();if(page==='adm')rr()}
  catch(x){cloudSet('تعذّر الاتصال بالسحابة. لن يتم حفظ التعديلات سحابياً حتى يعود الاتصال (أعيدي الدخول).',0)}}
@@ -726,7 +751,7 @@ const waAdmin=()=>window.open(waLink('مرحباً، أريد الاشتراك �
 const waAdminOld=()=>window.open('https://wa.me/967'+DEF_WA+'?text='+encodeURIComponent('مرحباً، أريد الاشتراك في تطبيق مِقدار'),'_blank');
 try{payInfo=JSON.parse(lsGet('miqdar_pay_v1')||'null')}catch(e){}
 async function loadPay(){try{const r=await rpc('get_pay_info',{});if(r&&r.ok){const ch=JSON.stringify(r)!==JSON.stringify(payInfo);payInfo=r;try{lsSet('miqdar_pay_v1',JSON.stringify(r))}catch(e){}if(ch&&page==='adm'&&!(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#app')&&/INPUT|TEXTAREA/.test(document.activeElement.tagName)))rr()}}catch(e){}return payInfo}
-function toast(m){const o=document.querySelector('.toast');if(o)o.remove();const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
+function toast(m,ms,er){const o=document.querySelector('.toast');if(o)o.remove();const t=document.createElement('div');t.className='toast'+(er?' terr':'');t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),ms||2200)}
 async function copyTxt(t){try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);return true}}catch(e){}
  try{const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,t.length);const ok=document.execCommand('copy');a.remove();return ok}catch(e){return false}}
 const appUrl=()=>((payInfo&&payInfo.app_url)||'').trim()||location.origin+location.pathname;
@@ -930,14 +955,14 @@ function lzUnpack(p){const wd=p[0],n=Math.floor((p.length-1)*8/wd),cs=[];let bit
  if(!cs.length)return new Uint8Array(0);const d=[];for(let i=0;i<256;i++)d[i]=[i];let w=d[cs[0]];if(!w)throw 0;const out=w.slice();
  for(let j=1;j<cs.length;j++){const c=cs[j];let e;if(d[c])e=d[c];else if(c===d.length)e=w.concat(w[0]);else throw 0;for(let q=0;q<e.length;q++)out.push(e[q]);d.push(w.concat(e[0]));w=e}return Uint8Array.from(out)}
 const ra7=r=>[r.k?r.k[0]:-1,r.k?r.k[1]:-1,r.p?r.p[0]:-1,r.p?r.p[1]:-1,r.f?r.f[0]:-1,r.f?r.f[1]:-1,r.def==='min'?1:0];
-const packF=l=>(l||[]).filter(f=>f.custom).map(f=>{const a=[f.id,f.g,f.t||'',f.name,f.d];if(f.mac||f.rng)a.push(f.mac?(Array.isArray(f.mac.x)?[f.mac.c,f.mac.p,f.mac.f,f.mac.x,f.mac.adj||0]:[f.mac.c,f.mac.p,f.mac.f]):0);if(f.rng&&f.rng.k)a.push([f.rng.k[0],f.rng.k[1],f.rng.p?f.rng.p[0]:-1,f.rng.p?f.rng.p[1]:-1,f.rng.f?f.rng.f[0]:-1,f.rng.f?f.rng.f[1]:-1,f.rng.def==='min'?1:0]);return a});
+const packF=l=>(l||[]).filter(f=>f.custom).map(f=>{const a=[f.id,f.g,f.t||'',f.name,f.d];if(f.mac||f.rng)a.push(f.mac?(Array.isArray(f.mac.x)?[f.mac.c,f.mac.p,f.mac.f,f.mac.x,f.mac.adj||0,f.mac.xa||0]:[f.mac.c,f.mac.p,f.mac.f]):0);if(f.rng&&f.rng.k)a.push([f.rng.k[0],f.rng.k[1],f.rng.p?f.rng.p[0]:-1,f.rng.p?f.rng.p[1]:-1,f.rng.f?f.rng.f[0]:-1,f.rng.f?f.rng.f[1]:-1,f.rng.def==='min'?1:0]);return a});
 const packC=c=>{c=c||{};return[(c.groups||[]).map(g=>[g.key,g.n,g.i||'',g.k,g.c,g.p,g.f].concat(g.rg?[ra7(g.rg)]:[])),(c.types||[]).map(t=>[t.g,t.key,t.n,t.k,t.c,t.p,t.f].concat(t.rg?[ra7(t.rg)]:[]))]};
 function encAcc(u){const o={v:3,u:[[u.name,u.phone,u.user,u.pass,u.active?0:1].concat(u.dev?[u.dev,u.devAt||0]:[])]},fs=packF(A.foods),pc=packC(A.cfg);
  if(fs.length)o.f=fs;if(pc[0].length||pc[1].length)o.c=pc;if((A.hidden||[]).length)o.h=A.hidden;
  const raw=new TextEncoder().encode(JSON.stringify(o)),a='M1.'+b64u(raw),z='M2.'+b64u(lzPack(raw));return z.length<a.length?z:a}
 // كود تحديث الأصناف والمجموعات (يستبدل القائمة القديمة على جهاز الطالبة دون لمس بياناتها ووجباتها)
 function encCat(){const o={v:4,ver:A.pubver||Date.now(),f:packF(A.foods),h:A.hidden||[],c:packC(A.cfg)},raw=new TextEncoder().encode(JSON.stringify(o)),a='M3.'+b64u(raw),z='M4.'+b64u(lzPack(raw));return z.length<a.length?z:a}
-const unF=l=>(l||[]).map(a=>{const x={id:a[0],g:a[1],t:a[2],name:a[3],d:a[4],custom:true};if(a[5]){x.mac={c:a[5][0],p:a[5][1],f:a[5][2]};if(Array.isArray(a[5][3])){x.mac.x=a[5][3];if(a[5][4])x.mac.adj=a[5][4]}}if(a[6]){const q=a[6];x.rng={k:[q[0],q[1]],def:q[6]?'min':'mid'};if(q[2]>=0)x.rng.p=[q[2],q[3]];if(q[4]>=0)x.rng.f=[q[4],q[5]]}return x});
+const unF=l=>(l||[]).map(a=>{const x={id:a[0],g:a[1],t:a[2],name:a[3],d:a[4],custom:true};if(a[5]){x.mac={c:a[5][0],p:a[5][1],f:a[5][2]};if(Array.isArray(a[5][3])){x.mac.x=a[5][3];if(a[5][4])x.mac.adj=a[5][4];if(a[5][5])x.mac.xa=a[5][5]}}if(a[6]){const q=a[6];x.rng={k:[q[0],q[1]],def:q[6]?'min':'mid'};if(q[2]>=0)x.rng.p=[q[2],q[3]];if(q[4]>=0)x.rng.f=[q[4],q[5]]}return x});
 const unC=c=>{const rd=q=>{const r={def:q[6]?'min':'mid'};if(q[0]>=0)r.k=[q[0],q[1]];if(q[2]>=0)r.p=[q[2],q[3]];if(q[4]>=0)r.f=[q[4],q[5]];return r};return{groups:(c[0]||[]).map(a=>{const x={key:a[0],n:a[1],i:a[2],k:a[3],c:a[4],p:a[5],f:a[6]};if(a[7])x.rg=rd(a[7]);return x}),types:(c[1]||[]).map(a=>{const x={g:a[0],key:a[1],n:a[2],k:a[3],c:a[4],p:a[5],f:a[6]};if(a[7])x.rg=rd(a[7]);return x})}};
 function decAcc(t){let c=String(t||'').replace(/[\s\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff"'`]/g,'');
  const m=/^M([1-4])\.(.+)$/.exec(c);
@@ -970,7 +995,7 @@ function admExtra(){
   <label class="f" style="margin-top:8px">القيمة الافتراضية<select id="${p}-rd"><option value="mid">المنتصف</option><option value="min">الحد الأدنى</option></select></label></div>`;
  const n4=p=>`<div class="g4"><input id="${p}-k" type="number" inputmode="decimal" placeholder="سعرات"><input id="${p}-c" type="number" inputmode="decimal" placeholder="كارب"><input id="${p}-p" type="number" inputmode="decimal" placeholder="بروتين"><input id="${p}-f" type="number" inputmode="decimal" placeholder="دهون"></div>`+rgf(p);
  return `\u0001foods\u0002<div class="card"><h2>المجموعات والأنواع (للأدمن)</h2><div class="qres"><small>معيار الحصة الواحدة وقيمها يحددها الأدمن فقط؛ تتحكم الطالبة بعدد الحصص فقط.</small></div>
- ${gs.map(g=>{const G=GR[g];return `<div class="it"><div><b>${G.i} ${esc(G.n)}</b><small>${G.ty?Object.entries(G.ty).map(([k,a])=>`<div class="tyl"><span><b>${esc(a[0])}</b>${k==='base'?'':' — '+a[2]+' كارب ▪ '+a[3]+' بروتين ▪ '+a[4]+' دهون ('+a[1]+' سعرة)'+(a[5]?' · نطاق تقديري':'')}</span><span class="tya">${k==='base'?'':`<button class="del ed" data-act="edt" data-g="${g}" data-t="${k}">✎ تعديل</button>`}${k==='base'?'':(ct.includes(g+'|'+k)&&g0[g]&&g0[g].ty&&g0[g].ty[k]?`<button class="del" data-act="delt" data-g="${g}" data-t="${k}">↺ الأصل</button>`:'')+`<button class="del" data-act="delt" data-m="del" data-g="${g}" data-t="${k}">×</button>`}</span></div>`).join('')+(A.cfg.types||[]).filter(x=>x.g===g&&x.del).map(x=>`<div class="tyl"><span style="color:var(--mu)">محذوف: ${esc(((g0[g]&&g0[g].ty&&g0[g].ty[x.key])||[x.key])[0])}</span><span class="tya"><button class="del ed" data-act="delt" data-g="${g}" data-t="${x.key}">↺ استرجاع</button></span></div>`).join(''):'الحصة: '+G.c+' كارب • '+G.p+' بروتين • '+G.f+' دهون ('+G.k+' سعرة)'+(G.rg?'<br>نطاق تقديري: '+esc(gRtxt({r:G.rg,b:{c:G.c}})):'')}</small></div>${cg.includes(g)?`<button class="del" data-act="delg" data-g="${g}">×</button>`:''}</div>`}).join('')}
+ ${gs.map(g=>{const G=GR[g];return `<div class="it"><div><b>${G.i} ${esc(G.n)}</b><small>${G.ty?Object.entries(G.ty).map(([k,a])=>`<div class="tyl"><span><b>${esc(a[0])}</b>${k==='base'?'':' — '+a[2]+' كارب ▪ '+a[3]+' بروتين ▪ '+a[4]+' دهون ('+a[1]+' سعرة)'+(a[5]?' · نطاق تقديري':'')}</span><span class="tya">${k==='base'?'':`<button class="del ed" data-act="edt" data-g="${g}" data-t="${k}">✎ تعديل</button>`}${k==='base'?'':(ct.includes(g+'|'+k)&&g0[g]&&g0[g].ty&&g0[g].ty[k]?`<button class="del" data-act="delt" data-g="${g}" data-t="${k}">↺ الأصل</button>`:'')+`<button class="del" data-act="delt" data-m="del" data-g="${g}" data-t="${k}">×</button>`}</span></div>`).join('')+(A.cfg.types||[]).filter(x=>x.g===g&&x.del).map(x=>`<div class="tyl"><span style="color:var(--mu)">محذوف: ${esc(((g0[g]&&g0[g].ty&&g0[g].ty[x.key])||[x.key])[0])}</span><span class="tya"><button class="del ed" data-act="delt" data-g="${g}" data-t="${x.key}">↺ استرجاع</button></span></div>`).join(''):'الحصة: '+G.c+' كارب • '+G.p+' بروتين • '+G.f+' دهون ('+G.k+' سعرة)'+(G.rg?'<br>نطاق تقديري: '+esc(gRtxt({r:G.rg,b:{c:G.c}})):'')}</small></div><span class="gmv"><button class="del" data-act="gmv" data-g="${g}" data-d="-1" aria-label="تحريك للأعلى"${gs.indexOf(g)===0?' disabled style="opacity:.3"':''}>▲</button><button class="del" data-act="gmv" data-g="${g}" data-d="1" aria-label="تحريك للأسفل"${gs.indexOf(g)===gs.length-1?' disabled style="opacity:.3"':''}>▼</button></span>${cg.includes(g)?`<button class="del" data-act="delg" data-g="${g}">×</button>`:''}</div>`}).join('')}
  <div class="f" style="margin-top:12px">إضافة مجموعة جديدة (قيم الحصة الواحدة)</div><div class="g2"><input id="ng-n" placeholder="اسم المجموعة"><input id="ng-i" placeholder="أيقونة (إيموجي)"></div>${n4('ng')}<button class="s full" style="margin-top:8px" data-act="addg">+ إضافة المجموعة</button>
  <div class="f" style="margin-top:14px">إضافة نوع فرعي داخل مجموعة</div><div class="g2"><select id="nt-g">${gs.map(g=>`<option value="${g}">${esc(GR[g].n)}</option>`).join('')}</select><input id="nt-n" placeholder="اسم النوع"></div>${n4('nt')}<div style="font-size:12px;color:var(--mu);margin:4px 0 8px">اتركي القيم فارغة لاستخدام قيم المجموعة.</div><button class="s full" data-act="addt">+ إضافة النوع</button>
  <div class="err" id="cfg-e"></div></div>
@@ -990,8 +1015,11 @@ function iv(f){if(f&&f.rng&&f.rng.k)return rgV(f,rgT(f));if(isC(f))return cIv(f)
 const ex=()=>S.ex||(S.ex={items:{},q:{}});
 /* v78: نوع الخضار (اختياري) لكل حالة — S.ex.vn={b8:'كوسا',...} */
 const VEGS={b8:'مطبوخة',b9:'غير مطبوخة',b39:'عصير'};
+const isVv=f=>!!(f&&f.g==='veg'&&String(f.id).indexOf('vv_')===0);
+function mkVeg(f0){const t=qg('veg').t,T={vc:[' مطبوخة','½ كوب'],vj:['','½ كوب'],vr:[' طازجة','1 كوب']}[t]||[' مطبوخة','½ كوب'],id='vv_'+f0.id+'_'+t,e=ex();(e.cu=e.cu||{})[id]={id,g:'veg',t,name:t==='vj'?'عصير '+f0.name:f0.name+T[0],d:T[1]};return id}
 function vegLbl(id){const nm=String((ex().vn||{})[id]||'').replace(/\s+/g,' ').trim();return id==='b39'?(nm?'عصير '+nm:'عصير خضروات'):(nm?nm+' ':'خضار ')+VEGS[id]}
-function vegFull(id,n,v,f){return vegLbl(id)+' ('+fd(f.d)+' • '+nf(n)+' حصة) — '+R(v.k*n)+' سعرة • '+fm(v.c*n)+' كارب غم • '+fm(v.p*n)+' بروتين غم • '+fm(v.f*n)+' دهون غم'}
+function vegSz(f,n){const d=String(f.d||''),h=d.indexOf('½')===0?.5:d.indexOf('1 كوب')===0?1:0;if(!h)return fd(f.d);const t=Math.round(h*n*4)/4,w=Math.floor(t),fr=t-w,F={0:'',.25:'¼',.5:'½',.75:'¾'}[fr];return (w?w:'')+(F||'')+' كوب'}
+function vegFull(id,n,v,f){return (VEGS[id]?vegLbl(id):f.name)+' ('+vegSz(f,n)+' • '+nf(n)+' حصة) — '+R(v.k*n)+' سعرة • '+fm(v.c*n)+' كارب غم • '+fm(v.p*n)+' بروتين غم • '+fm(v.f*n)+' دهون غم'}
 const qg=g=>ex().q[g]||(ex().q[g]={t:GR[g].ty?Object.keys(GR[g].ty)[0]:'',n:0});
 function gInfo(g,t){const G=GR[g];if(G.ty){const tk=G.ty[t]?t:Object.keys(G.ty)[0],a=G.ty[tk];return{b:{k:a[1],c:a[2],p:a[3],f:a[4]},r:a[5],key:g+'|'+tk}}return{b:{k:G.k,c:G.c,p:G.p,f:G.f},r:G.rg,key:g}}
 function gT(key,r){const m=(typeof S!=='undefined'&&S&&S.ex&&S.ex.gt)||{},v=m[key];return v!=null?v:(r.def==='min'?0:.5)}
@@ -1007,7 +1035,7 @@ const tn=(g,t)=>(GR[g].ty&&GR[g].ty[t]||[''])[0];
 /* v63: تركيب الحصص — يُحفظ داخل mac.x = [[المجموعة، النوع، عدد الحصص]] و mac.adj = {c,p,f} (تعديل بالغم) */
 const OTH={k:60,c:15,p:0,f:0};
 const CCODE={starch:'ن',veg:'خ',fruit:'ف',milk:'ح',meat:'ل',fat:'د'};
-const MCODE={vl:'ل ق ج د',lean:'ل ق د',med:'ل م د',high:'ل ع د',skim:'ح خالي الدسم',low:'ح قليل الدسم',full:'ح كامل الدسم'};
+const MCODE={vl:'ل ق د ج',lean:'ل ق د',med:'ل م د',high:'ل ع د',skim:'ح خالي الدسم',low:'ح قليل الدسم',full:'ح كامل الدسم'};
 const MEAT_VL={k:35,c:0,p:7,f:1};
 const isC=f=>!!(f&&f.mac&&Array.isArray(f.mac.x));
 function cV(g,t){if(g==='oth')return OTH;if(g==='meat'&&t==='vl')return MEAT_VL;return gvD(g,t)}
@@ -1015,7 +1043,7 @@ function cCode(g,t){if(g==='oth')return 'ك. أخرى';if(g==='meat'&&t==='vl')r
 const cX=f=>isC(f)?f.mac.x.filter(a=>a&&(a[0]==='oth'||GR[a[0]])&&+a[2]>0):[];
 function cAdj(f){const a=(f&&f.mac&&f.mac.adj)||{};return{c:+a.c||0,p:+a.p||0,f:+a.f||0}}
 function cIv(f){let k=0,c=0,p=0,x=0;cX(f).forEach(([g,t,n])=>{const v=cV(g,t);k+=v.k*n;c+=v.c*n;p+=v.p*n;x+=v.f*n});const a=cAdj(f);c=Math.max(0,c+a.c);p=Math.max(0,p+a.p);x=Math.max(0,x+a.f);k+=mk4(a.c,a.p,a.f);return{k:+Math.max(0,k).toFixed(1),c:+c.toFixed(1),p:+p.toFixed(1),f:+x.toFixed(1)}}
-const pIn=(f,g)=>isC(f)?cX(f).reduce((s,[a,,n])=>(a===g||(a==='oth'&&g===f.g))?s+(+n):s,0):(f&&f.g===g?1:0);
+const pIn=(f,g)=>isC(f)?(f.g===g&&GR[g]&&GR[g].nv?1:cX(f).reduce((s,[a,,n])=>(a===g||(a==='oth'&&g===f.g))?s+(+n):s,0)):(f&&f.g===g?1:0);
 const cLabel=(f,q)=>{const l=cX(f).map(([g,t,n])=>nf(n*(q||1))+' '+cCode(g,t)).join(' + '),a=cAdj(f),e=[];if(a.c)e.push((a.c>0?'+':'')+fm(a.c)+' كارب');if(a.p)e.push((a.p>0?'+':'')+fm(a.p)+' بروتين');if(a.f)e.push((a.f>0?'+':'')+fm(a.f)+' دهون');return l+(e.length?(l?' • ':'')+'تعديل: '+e.join(' ، ')+' غم':'')};
 
 let op={},eid=null,lastTog=null,anim=true;
@@ -1064,14 +1092,14 @@ function totals(){
  const add=(g,t,n,v0)=>{if(!(n>0))return;const v=v0||gv(g,t),x=per[g];x.n+=n;['k','c','p','f'].forEach(z=>{x[z]+=v[z]*n;T[z]+=v[z]*n})};
  const e=ex();
  // رفع عدد حصص المجموعة تلقائياً ليطابق مجموع حصص أصنافها إن تجاوزته
- {let ch=false;Object.keys(GR).forEach(g=>{let sm=0;Object.entries(e.items).forEach(([id,n])=>{const f=byId(id);if(f&&n>0)sm+=n*pIn(f,g)});sm=+sm.toFixed(2);const q=qg(g);if(sm>q.n){q.n=sm;ch=true}});if(ch)save()}
+ {let ch=false;Object.keys(GR).forEach(g=>{let sm=0,so=0;Object.entries(e.items).forEach(([id,n])=>{const f=byId(id);if(f&&n>0){sm+=n*pIn(f,g);so+=n*(isC(f)?cX(f).reduce((z,[a,,m])=>(a===g||(a==='oth'&&g===f.g))?z+(+m):z,0):(f.g===g?1:0))}});sm=+sm.toFixed(2);so=+so.toFixed(2);const q=qg(g);if(sm>q.n){q.n=sm;if(GR[g].nv)q.au=1;ch=true}else if(GR[g].nv&&q.n>sm&&(q.au||(q.au===undefined&&+(+q.n).toFixed(2)===so))){q.n=sm;q.au=1;ch=true}});if(ch)save()}
  Object.keys(GR).forEach(g=>{const q=e.q[g]||{t:GR[g].ty?Object.keys(GR[g].ty)[0]:'',n:0},x=per[g];x.N=+q.n||0;x.t=q.t;x.sum=0});
  Object.entries(e.items).forEach(([id,n])=>{const f=byId(id);if(f&&n>0){
   if(isC(f)){const xs=cX(f),P=per[f.g],v=iv(f);
    ['k','c','p','f'].forEach(z=>{P[z]+=v[z]*n;T[z]+=v[z]*n});
-   xs.forEach(([g,t,q])=>{const m=q*n,g2=g==='oth'?f.g:g;per[g2].sum+=m;per[g2].cx+=m;if(g2!==f.g)per[g2].items.push(f.name+' ('+nf(m)+' حصة من تركيب — سعراتها محسوبة في «'+GR[f.g].n+'»)')});
+   const nvG=!!(GR[f.g]&&GR[f.g].nv);if(nvG){P.sum+=n;P.cx+=n}xs.forEach(([g,t,q])=>{if(g==='oth'&&nvG)return;const m=q*n,g2=g==='oth'?f.g:g;per[g2].sum+=m;per[g2].cx+=m;if(g2!==f.g)per[g2].items.push(f.name+' ('+nf(m)+' حصة من تركيب — سعراتها محسوبة في «'+GR[f.g].n+'»)')});
    P.items.push(f.name+' ('+n+')')}
-  else{add(f.g,f.t,n,iv(f));per[f.g].sum+=n;per[f.g].items.push(VEGS[id]&&f.g==='veg'?vegFull(id,n,iv(f),f):f.g==='free'?f.name+' ('+fd(f.d)+' • '+nf(n)+' حصة) — '+R(iv(f).k*n)+' سعرة':f.name+' ('+n+')')}}});
+  else{add(f.g,f.t,n,iv(f));per[f.g].sum+=n;per[f.g].items.push((VEGS[id]||isVv(f))&&f.g==='veg'?vegFull(id,n,iv(f),f):f.g==='free'?f.name+' ('+fd(f.d)+' • '+nf(n)+' حصة) — '+R(iv(f).k*n)+' سعرة':f.name+' ('+n+')')}}});
  Object.keys(GR).forEach(g=>{const x=per[g],rest=x.N-x.sum;if(rest>0)add(g,x.t,rest,gvA(g,x.t,rest));x.over=Math.max(0,x.sum-x.N);x.n=Math.max(x.N,x.sum)});
  return{T,per};
 }
@@ -1104,9 +1132,9 @@ function pHome(){
  [['البروتين',t.p,T.p],['الكارب',t.c,T.c],['الدهون',t.f,T.f]].forEach(([n,r,u])=>{if(u-r>.5)w.push(`${n} بمقدار ${R(u-r)} غم`)});
  return `<div class="sb"><div class="sbi"><div class="sk${o?' o':''}"><small>${o?'تجاوز السعرات':'السعرات المتبقية'}</small><b>${R(Math.abs(rem))}</b><small>مطلوب ${t.k} · مستهلك ${R(T.k)}</small></div><div class="rings cmp">${ring('كارب',t.c,T.c)}${ring('بروتين',t.p,T.p)}${ring('دهون',t.f,T.f)}</div></div></div>
  ${w.length?`<div class="warn" style="margin:0 0 10px">تنبيه لطيف: تجاوزت الحد في ${w.join('، ')}.</div>`:''}
- ${autoBox(t,T,per)}<h2>مجموعات البدائل الغذائية</h2>${Object.keys(GR).map(g=>gcard(g,per[g])).join('')}
- <button class="full" data-act="newcase" style="margin-bottom:8px">＋ حالة جديدة (تصفير الجدول والبيانات)</button>
- <button class="r full" data-act="reset">بدء يوم جديد (تصفير الوجبات)</button>`;
+ ${autoBox(t,T,per)}<h2>مجموعات البدائل الغذائية</h2>${homeGroups(per)}
+ <button class="r full" data-act="reset" style="margin-bottom:8px">بدء يوم جديد (تصفير الوجبات)</button>
+ <button class="full" data-act="newcase">＋ حالة جديدة (تصفير الجدول والبيانات)</button>`;
 }
 const fm=v=>+(+v).toFixed(1);
 const FR={'¼':.25,'½':.5,'⅓':1/3,'⅔':2/3,'¾':.75,'⅛':.125};
@@ -1117,11 +1145,12 @@ function fd(d){return gm(d==null?'':d).replace(/[\u200e\u200f\u202a-\u202e\u2066
 function tot(d,n){d=gm(d);const c=String(d).replace(/[\u2066\u2069]/g,'').replace(/(\d+)\s*[\/\\]\s*(\d+)/g,'$1/$2');if(!/^\s*(\d|[¼½⅓⅔¾⅛])/.test(c))return nf(n)+' × '+d;
  const fr=/\d+\/\d+/.test(c),r=c.replace(/(\d+)\/(\d+)|(\d+(?:\.\d+)?)?([¼½⅓⅔¾⅛])|\d+(?:\.\d+)?/g,(m,x,y,a,b)=>y?nf(x/y*n):nf(((a?+a:0)+(b?FR[b]:(a?0:+m)))*n));
  return fr&&/^1 رغيف$/.test(r)?'1 رغيف كامل':r}
-function pls(g,x,q){const live=x.n>0,v=live?x:gv(g,q.t);
+function pls(g,x,q){const live=x.n>0,v=live?x:gv(g,q.t);if(GR[g]&&GR[g].nv&&!live)return '<span class="pl r">القيم حسب كل صنف تضيفينه</span>';
  return `<span class="pl k">${fm(v.k)} سعرة</span><span class="pl c">كارب ${fm(v.c)} غم</span><span class="pl p">بروتين ${fm(v.p)} غم</span><span class="pl f">دهون ${fm(v.f)} غم</span>${live?'':'<span class="pl r">لكل حصة</span>'}`}
 function isGen(g,t){const a=GR[g]&&GR[g].ty&&GR[g].ty[t];return !t||/^(base|gen|general|all|common|عام|الكل|عامة)$/i.test(String(t).trim())||!!(a&&/^\s*(عام|عامة|الكل)\s*$/.test(String(a[0])))}
 const pk={};
-function csRaw(g,q,G){return all().filter(f=>f.g===g&&(!G.ty||isGen(g,q.t)||f.t===q.t))}
+function csRaw(g,q,G){return all().filter(f=>f.g===g&&!(g==='veg'&&(f.id==='b8'||f.id==='b9'||f.id==='b39'))&&(g==='veg'||!G.ty||isGen(g,q.t)||f.t===q.t))}
+const vegSt=f=>f&&f.g==='veg'?(f.id==='b8'?'مطبوخ':f.id==='b9'?'غير مطبوخ':f.id==='b39'?'عصير خضروات':(f.t&&GR.veg.ty&&GR.veg.ty[f.t]?GR.veg.ty[f.t][0]:'')):'';
 /* v66: دمج الأصناف المتطابقة في القيم (سعرات/كارب/بروتين/دهون) في خيار واحد باسم المجموعة؛ تبقى الأصناف المختلفة أو المخصصة منفصلة */
 const csM={},csGet=id=>byId(id)||csM[id]||null;
 function csList(g,q,G){return csRaw(g,q,G)}
@@ -1135,7 +1164,13 @@ function csListMerged_unused(g,q,G){const raw=csRaw(g,q,G),cl={},out=[];
   const e={id,g,t:tt,name:nm,d:'حصة واحدة',_m:true,_v:v,_names:c.map(x=>x.name)};csM[id]=e;out.push(e)});
  return out}
 function csSel(g,l){return l.find(f=>f.id===pk[g])||l[0]||null}
-const csLab=f=>f&&f._m?`<span class="n">${esc(f.name)}</span><span class="m">${R(f._v.k)} سعرة • ${fm(f._v.c)} كارب • ${fm(f._v.p)} بروتين • ${fm(f._v.f)} دهون<i class="hide"> ${esc(f._names.join(' '))}</i></span>`:f?`<span class="n">${esc(fd(f.name))}</span><span class="m">${esc(fd(f.d))}${f.rng&&f.rng.k?' • '+fm(f.rng.k[0])+'–'+fm(f.rng.k[1])+' سعرة':''}</span>`:'<span class="n">لا توجد أصناف لهذا النوع</span>';
+const csLab=f=>f&&f._m?`<span class="n">${esc(f.name)}</span><span class="m">${R(f._v.k)} سعرة • ${fm(f._v.c)} كارب • ${fm(f._v.p)} بروتين • ${fm(f._v.f)} دهون<i class="hide"> ${esc(f._names.join(' '))}</i></span>`:f?`<span class="n">${esc(fd(f.name))}</span><span class="m">${esc(fd(f.d))}${vegSt(f)?' • '+esc(vegSt(f)):''}${f.rng&&f.rng.k?' • '+fm(f.rng.k[0])+'–'+fm(f.rng.k[1])+' سعرة':''}</span>`:'<span class="n">لا توجد أصناف لهذا النوع</span>';
+function selOpen(g){csClose();const its=Object.entries(ex().items).map(([id,n])=>[byId(id),n]).filter(([f,n])=>f&&f.g===g&&n>0);let T={k:0,c:0,p:0,f:0};
+ const rows=its.map(([f,n])=>{const v=iv(f);T.k+=v.k*n;T.c+=v.c*n;T.p+=v.p*n;T.f+=v.f*n;return `<div class="svr"><div><b>${esc(fd(f.name))}</b><small>${nf(n)} حصة · ${esc(tot(f.d,n))}<br>كارب ${fm(v.c*n)} • بروتين ${fm(v.p*n)} • دهون ${fm(v.f*n)} غم</small></div><span class="svk">${R(v.k*n)} سعرة</span></div>`}).join('');
+ const ov=document.createElement('div');ov.className='cs-ov';ov.id='csov';
+ ov.innerHTML=`<div class="cs-sh"><div class="cs-hd"><b>الأكلات المختارة — ${esc(GR[g].n)}</b><button type="button" class="cs-x">إغلاق</button></div><div class="cs-ls sv">${its.length?rows+`<div class="svt">المجموع: ${R(T.k)} سعرة · كارب ${fm(T.c)} • بروتين ${fm(T.p)} • دهون ${fm(T.f)} غم</div>`:'<div class="sve">لم تختاري أي أكلة من هذه المجموعة بعد</div>'}</div></div>`;
+ ov.addEventListener('click',e=>{if(e.target===ov||e.target.classList.contains('cs-x'))csClose()});
+ document.body.appendChild(ov);requestAnimationFrame(()=>ov.classList.add('in'))}
 function csPick(g,q,G){const l=csList(g,q,G),c=csSel(g,l);
  return `<select id="sel-${g}" class="hide" tabindex="-1" aria-hidden="true">${l.length?l.map(f=>`<option value="${f.id}"${c&&c.id===f.id?' selected':''}>${esc(f.name)}</option>`).join(''):'<option value="" disabled selected></option>'}</select><button type="button" class="cs-b cs-w" id="csb-${g}" data-act="cso" data-g="${g}"${l.length?'':' disabled'} aria-haspopup="listbox">${csLab(c)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>`}
 function csPanel(g,q,G){const l=csList(g,q,G),c=csSel(g,l);if(!l.length)return'';
@@ -1148,7 +1183,7 @@ function macFill(g){const s=$('#sel-'+g),f=s&&s.value?csGet(s.value):null;if(!f)
 function macVals(g){const r=['mc','mp','mf'].map(k=>{const e=$('#'+k+'-'+g);return e&&e.value!==''?+e.value:NaN});return r}
 function macCalc(g){const [c,p,f]=macVals(g),e=$('#mk-'+g);if(!e)return;if([c,p,f].some(x=>!(x>=0))){e.textContent='';return}const k=mk4(c,p,f),n=+($('#sn-'+g)||{}).value||1;e.innerHTML=`<b>${R(k)} سعرة</b> للحصة (كارب×4 + بروتين×4 + دهون×9)<br>الإجمالي لـ ${nf(n)} حصة: كارب ${fm(c*n)} • بروتين ${fm(p*n)} • دهون ${fm(f*n)} غم — ${R(k*n)} سعرة`}
 document.addEventListener('input',e=>{const t=e.target;if(t.classList&&t.classList.contains('vtn')&&t.dataset.id){const E=ex();(E.vn=E.vn||{})[t.dataset.id]=t.value.slice(0,40);save();return}if(t.classList&&t.classList.contains('vrp')&&t.dataset.key){const key=t.dataset.key,g=key.split('|')[0],gi=gInfo(g,key.split('|')[1]||''),tt=+t.value/100,j=+t.dataset.j,E=ex();E.gp=E.gp||{};const a=E.gp[key]=E.gp[key]||{};a[j]=tt;const v=gvT(gi,tt),l=document.getElementById('gp-'+key+'-'+j);if(l)l.innerHTML='<b>'+R(v.k)+'</b> سعرة • ب '+fm(v.p)+' • د '+fm(v.f);return}
-if(t.classList&&t.classList.contains('mi'))macCalc(t.dataset.g);if(t.classList&&t.classList.contains('vrs')&&t.dataset.key){const key=t.dataset.key,g=key.split('|')[0],gi=gInfo(g,key.split('|')[1]||''),tt=+t.value/100;(ex().gt=ex().gt||{})[key]=tt;if(ex().gp)delete ex().gp[key];document.querySelectorAll('.vrp[data-key="'+key+'"]').forEach(r=>{r.value=Math.round(tt*100);const pv=gvT(gi,tt),l=document.getElementById('gp-'+key+'-'+r.dataset.j);if(l)l.innerHTML='<b>'+R(pv.k)+'</b> سعرة • ب '+fm(pv.p)+' • د '+fm(pv.f)});const v=gvT(gi,tt),e2=document.getElementById('gv-'+key);if(e2)e2.innerHTML='القيمة المحددة للحصة: <b>'+R(v.k)+'</b> سعرة • بروتين <b>'+fm(v.p)+'</b> • دهون <b>'+fm(v.f)+'</b> • كارب <b>'+fm(v.c)+'</b>';return}
+if(t.classList&&t.classList.contains('mi'))macCalc(t.dataset.g);if(t.classList&&t.classList.contains('vrs')&&t.dataset.key){const key=t.dataset.key,g=key.split('|')[0],gi=gInfo(g,key.split('|')[1]||''),tt=+t.value/100;(ex().gt=ex().gt||{})[key]=tt;if(ex().gp)delete ex().gp[key];document.querySelectorAll('.vrp[data-key="'+key+'"]').forEach(r=>{r.value=Math.round(tt*100);const pv=gvT(gi,tt),l=document.getElementById('gp-'+key+'-'+r.dataset.j);if(l)l.innerHTML='<b>'+R(pv.k)+'</b> سعرة • ب '+fm(pv.p)+' • د '+fm(pv.f)});const v=gvT(gi,tt),e2=document.getElementById('gv-'+key);if(e2)e2.innerHTML=vChips(v);return}
  if(t.classList&&t.classList.contains('vrs')){const id=t.dataset.id,f=byId(id);if(!f||!f.rng)return;const tt=+t.value/100;(ex().rt=ex().rt||{})[id]=tt;const v=rgV(f,tt),n=ex().items[id]||0,e2=$('#rv-'+id);if(e2)e2.innerHTML='القيمة المحددة: <b>'+R(v.k)+'</b> سعرة للحصة — <b>'+R(v.k*n)+'</b> سعرة لـ '+nf(n)+' حصة'}});
 document.addEventListener('change',e=>{const t=e.target;if(t.classList&&t.classList.contains('vrs')||t.classList.contains('vrp')){save();rr()}if(t.dataset&&t.dataset.rtp){const p=document.getElementById(t.dataset.rtp+'-rg');if(p)p.classList.toggle('hide',!t.checked)}});
 document.addEventListener('change',e=>{const t=e.target,i=t.id||'';if(i.indexOf('sn-')===0)macCalc(i.slice(3));else if(i.indexOf('ms-')===0){const n=$('#mn-'+i.slice(3));if(n)n.classList.toggle('hide',!t.checked)}});
@@ -1159,24 +1194,26 @@ function macAdd(g,id,n){const mp=$('#mac-'+g);if(!mp||mp.classList.contains('hid
  const it={id:nid,g:f0.g,t:f0.t,name:nm,d:f0.d,mac:{c:+c.toFixed(2),p:+p.toFixed(2),f:+f.toFixed(2)}};
  if(keep){it.mine=true;(S.mine=S.mine||[]).push(it)}else{(ex().cu=ex().cu||{})[nid]=it}
  addItem(nid,n);return true}
-function gpUi(g,gi,x){const rest=Math.max(0,(x.N||0)-(x.sum||0)),np=Math.ceil(rest-1e-9);if(!(np>=1))return'<div class="mh" style="font-size:12px;color:var(--mu);margin-top:6px">لا توجد حصص عامة غير مخصصة لأصناف لضبطها.</div>';
- let h='<div class="f" style="margin-top:10px">أو اضبطي كل حصة على حدة</div>';
+let gpOpen={};
+function vChips(v){return `<span class="vch"><b>${R(v.k)}</b> سعرة</span><span class="vch">كارب <b>${fm(v.c)}</b></span><span class="vch">بروتين <b>${fm(v.p)}</b></span><span class="vch">دهون <b>${fm(v.f)}</b></span>`}
+function gpUi(g,gi,x){const rest=Math.max(0,(x.N||0)-(x.sum||0)),np=Math.ceil(rest-1e-9);if(!(np>=1))return'';
+ const op2=!!gpOpen[gi.key];let h=`<button type="button" class="gpt" data-act="gpt" data-key="${esc(gi.key)}"><span>ضبط كل حصة على حدة (${np})</span><i>${op2?'▴':'▾'}</i></button>`;if(!op2)return h;h+='<div class="gpl">';
  for(let j=0;j<np;j++){const tt=gpT(gi,j),v=gvT(gi,tt),w=Math.min(1,rest-j);
   h+=`<div class="vp"><div class="vpl"><b>الحصة ${j+1}${w<1?' (نصف)':''}</b><span id="gp-${esc(gi.key)}-${j}"><b>${R(v.k)}</b> سعرة • ب ${fm(v.p)} • د ${fm(v.f)}</span></div><input type="range" class="vrp" min="0" max="100" step="1" value="${Math.round(tt*100)}" data-key="${esc(gi.key)}" data-j="${j}" aria-label="ضبط الحصة ${j+1}"></div>`}
- return h}
+ return h+'</div>'}
 function gcard(g,x){
  const G=GR[g],q=qg(g),std=t=>{const v=gv(g,t);return `${v.c} كارب • ${v.p} بروتين • ${v.f} دهون (${v.k} سعرة)`};
  let h=`<div class="gc"><button class="gh" data-act="tog" data-g="${g}"><span class="ic">${G.i}</span><span class="gn"><b>${G.n}</b><div class="pls">${pls(g,x,q)}</div></span><span class="gt"><b>${x.N}</b> حصة${x.over>0?'<small class="bad">زيادة '+(+x.over.toFixed(2))+'</small>':'<small>'+R(x.k)+' سعرة</small>'}</span></button>`;
  if(op[g]){
   h+=`<div class="gb${lastTog===g?' opn':''}">`;
-  if(g==='free')h+=`<div class="qres" style="margin:8px 0"><small><b>الأطعمة الحرة:</b> أقل من 20 سعرة أو ≤ 5 غم كارب للحصة — يُفضّل ألا تتجاوز 3 حصص يومياً موزعة خلال اليوم للأطعمة ذات الحصة المحددة، وغير محددة للخالية من الطاقة.<br>قيمها صفرية افتراضياً (0 سعرة • 0 كارب • 0 بروتين • 0 دهون) ولا تُخصم من حصص المجموعات الأخرى. لإدخال قيمة فعلية لصنف معيّن في حالة خاصة استخدمي «إضافة صنف جديد» ثم اختاري الإدخال اليدوي.</small></div>`;
-  if(G.ty)h+=`<div class="f" style="margin-top:10px">نوع الحصص غير المخصصة لأصناف</div><div class="opts">${Object.entries(G.ty).map(([k,a])=>`<button class="${q.t===k?'on':''}" data-act="gty" data-g="${g}" data-t="${k}">${a[0]}</button>`).join('')}</div>`;
-  {const gi=gInfo(g,q.t);if(gi.r){const tt=gT(gi.key,gi.r),v=gvT(gi,tt);h+=`<div class="vr"><div class="vrl">نطاق تقديري للحصة: ${esc(gRtxt(gi))}</div><input type="range" class="vrs" min="0" max="100" step="1" value="${Math.round(tt*100)}" data-key="${esc(gi.key)}" aria-label="ضبط القيمة داخل النطاق"><div class="vrv" id="gv-${esc(gi.key)}">القيمة المحددة للحصة: <b>${R(v.k)}</b> سعرة • بروتين <b>${fm(v.p)}</b> • دهون <b>${fm(v.f)}</b> • كارب <b>${fm(v.c)}</b></div><div class="mh" style="font-size:12px;color:var(--mu);margin-top:6px">تُطبَّق على الحصص العامة غير المخصصة لأصناف فقط؛ أما الأصناف المحددة فتُحسب بقيمها الخاصة. الافتراضي: ${gi.r.def==='min'?'الحد الأدنى':'المنتصف'}.</div>${gpUi(g,gi,x)}</div>`}}
-  h+=`<div class="std">الحصة الواحدة: ${std(q.t)}</div><div class="it"><div><b>عدد حصص المجموعة</b><small>تحددينه أنتِ، والأصناف أدناه تُحسب ضمنه</small></div><div class="q"><button data-act="qm" data-g="${g}">−</button><b class="qn">${q.n}</b><button data-act="qp" data-g="${g}">+</button></div></div>`;
-  if(g==='veg')h+=`<div class="f" style="margin-top:10px">حالة الخضروات — حددي عدد الحصص لكل حالة</div>`+[['b8','مطبوخ'],['b9','غير مطبوخ'],['b39','عصير خضروات']].map(([id,lb])=>{const f=byId(id);if(!f)return'';const n=ex().items[id]||0;return `<div class="it"><div><b>${lb}</b><small>الحصة الواحدة = ${esc(fd(f.d))}${n?`<br><b class="tq">المقدار الكلي: ${esc(tot(f.d,n))}</b>`:''}</small><input type="text" class="vtn" data-id="${id}" maxlength="40" placeholder="نوع الخضار (اختياري، مثل: كوسا، خيار، طماطم)" value="${esc((ex().vn||{})[id]||'')}" aria-label="نوع الخضار (اختياري)"></div><div class="q"><button data-act="im" data-id="${id}">−</button><b class="qn">${n}</b><button data-act="ip" data-id="${id}">+</button></div></div>`}).join('');
-  Object.entries(ex().items).forEach(([id,n])=>{const f=byId(id);if(!f||(f.g!==g&&!(isC(f)&&pIn(f,g)>0)))return;if(f.g!==g){const pn=pIn(f,g)*n;h+=`<div class="it"><div><b>${esc(fd(f.name))}</b> <span class="bd">من تركيب حصص</span><small>${nf(pn)} حصة من هذه المجموعة ضمن تركيب الصنف، تُخصم من رصيدها وسعراتها محسوبة في «${esc(GR[f.g].n)}» (للتعديل: من هناك)</small></div></div>`;return}if(g==='veg'&&['b8','b9','b39'].includes(id))return;const v=iv(f);
+  if(g==='free')h+=hintBox('free',`<b>الأطعمة الحرة:</b> أقل من 20 سعرة أو ≤ 5 غم كارب للحصة — يُفضّل ألا تتجاوز 3 حصص يومياً موزعة خلال اليوم للأطعمة ذات الحصة المحددة، وغير محددة للخالية من الطاقة.<br>قيمها صفرية افتراضياً (0 سعرة • 0 كارب • 0 بروتين • 0 دهون) ولا تُخصم من حصص المجموعات الأخرى. لإدخال قيمة فعلية لصنف معيّن في حالة خاصة استخدمي «إضافة صنف جديد» ثم اختاري الإدخال اليدوي.`);
+  if(G.ty)h+=`<div class="f" style="margin-top:10px">نوع الحصص غير المخصصة لأصناف</div><div class="opts opg">${Object.entries(G.ty).map(([k,a])=>`<button class="${q.t===k?'on':''}" data-act="gty" data-g="${g}" data-t="${k}">${a[0]}</button>`).join('')}</div><div class="opgh">اسحبي لرؤية بقية الأنواع ←</div>`;
+  {const gi=gInfo(g,q.t);if(gi.r){const tt=gT(gi.key,gi.r),v=gvT(gi,tt);h+=`<div class="vr"><div class="vrl"><span>نطاق تقديري للحصة</span><b>${esc(gRtxt(gi))}</b></div><input type="range" class="vrs" min="0" max="100" step="1" value="${Math.round(tt*100)}" data-key="${esc(gi.key)}" aria-label="ضبط القيمة داخل النطاق"><div class="vrv" id="gv-${esc(gi.key)}">${vChips(v)}</div>${hintBox('rg-'+gi.key,`للحصص العامة غير المخصصة لأصناف فقط — الافتراضي: ${gi.r.def==='min'?'الحد الأدنى':'المنتصف'}`)}${gpUi(g,gi,x)}</div>`}}
+  h+=(GR[g].nv?'<div class="std">القيم تُحسب حسب كل صنف يُضاف</div>':`<div class="std">الحصة الواحدة: ${std(q.t)}</div>`)+`<div class="it"><div><b>عدد حصص المجموعة</b><small>تحددينه أنتِ، والأصناف أدناه تُحسب ضمنه</small></div><div class="q"><button data-act="qm" data-g="${g}">−</button><b class="qn">${q.n}</b><button data-act="qp" data-g="${g}">+</button></div></div>`;
+  Object.entries(ex().items).forEach(([id,n])=>{const f=byId(id);if(!f||(f.g!==g&&!(isC(f)&&pIn(f,g)>0)))return;if(f.g!==g){const pn=pIn(f,g)*n;h+=`<div class="it"><div><b>${esc(fd(f.name))}</b> <span class="bd">من تركيب حصص</span><small>${nf(pn)} حصة من هذه المجموعة ضمن تركيب الصنف، تُخصم من رصيدها وسعراتها محسوبة في «${esc(GR[f.g].n)}» (للتعديل: من هناك)</small></div></div>`;return}const v=iv(f);
    h+=`<div class="it"><div><b>${esc(fd(f.name))}</b>${isC(f)?' <span class="bd">تركيب حصص</span>':f.mac?' <span class="bd">ماكروز معدّلة</span>':''}<small>الحصة الواحدة = ${esc(fd(f.d))}${f.t?' · '+tn(g,f.t):''}${isC(f)?'<br>التركيب: '+esc(cLabel(f,n))+(n!==1?' (لـ '+nf(n)+' حصة)':''):''}<br><b class="tq">المقدار الكلي: ${esc(tot(f.d,n))}</b> — ${R(v.k*n)} سعرة${f.mac?'<br>كارب '+fm(v.c*n)+' • بروتين '+fm(v.p*n)+' • دهون '+fm(v.f*n)+' غم':''}</small></div><div class="q"><button data-act="im" data-id="${id}">−</button><b class="qn">${n}</b><button data-act="ip" data-id="${id}">+</button><button class="del" data-act="irm" data-id="${id}" aria-label="حذف">×</button></div></div>${f.rng?`<div class="vr"><div class="vrl">${esc(rgTxt(f,n))}</div><input type="range" class="vrs" min="0" max="100" step="1" value="${Math.round(rgT(f)*100)}" data-id="${id}" aria-label="ضبط القيمة داخل النطاق"><div class="vrv" id="rv-${id}">القيمة المحددة: <b>${R(v.k)}</b> سعرة للحصة — <b>${R(v.k*n)}</b> سعرة لـ ${nf(n)} حصة</div></div>`:''}`});
-  h+=x.over>0?`<div class="warn">الأصناف المختارة (${+x.sum.toFixed(2)} حصة) تتجاوز حصص المجموعة المحددة (${x.N}). لم يتغيّر العدد المحدد، والزيادة محسوبة في السعرات؛ زيدي حصص المجموعة أو قلّلي الأصناف.</div>`:`<div class="std">موزّع على أصناف: ${+x.sum.toFixed(2)} من ${x.N} — غير مخصص: ${+(x.N-x.sum).toFixed(2)}${x.N-x.sum>0&&G.ty?' (يُحسب بنوع '+tn(g,q.t)+')':''}</div>`;
+  h+=x.over>0?`<div class="warn">الأصناف المختارة (${+x.sum.toFixed(2)} حصة) تتجاوز حصص المجموعة المحددة (${x.N}). لم يتغيّر العدد المحدد، والزيادة محسوبة في السعرات؛ زيدي حصص المجموعة أو قلّلي الأصناف.</div>`:`<div class="std">موزّع على أصناف: ${+x.sum.toFixed(2)} من ${x.N} — غير مخصص: ${+(x.N-x.sum).toFixed(2)}${x.N-x.sum>0&&G.ty?' (يُحسب بنوع '+tn(g,q.t)+')':''}${g==='veg'&&x.N>0?'<br><b class="tq">المقدار الكلي للمجموعة: '+vegSz({d:q.t==='vr'?'1 كوب':'½ كوب'},x.N)+'</b>':''}</div>`;
+  {const sc=Object.entries(ex().items).filter(([id,n])=>{const f=byId(id);return f&&f.g===g&&n>0}).length;h+=`<div class="hnt"><button type="button" class="hb sx" data-act="selv" data-g="${g}" aria-label="الأكلات المختارة"><b>${sc}</b><span>الأكلات المختارة</span><i>◂</i></button></div>`}
   h+=`<div class="pick">${csPick(g,q,G)}<select id="sn-${g}">${[.5,1,1.5,2,3].map(n=>`<option${n===1?' selected':''}>${n}</option>`).join('')}</select><button data-act="iadd" data-g="${g}">إضافة</button>${macPanel(g,q,G)}${csPanel(g,q,G)}</div>`;
   h+='</div>';
  }
@@ -1277,20 +1314,28 @@ function undist(D,per){
  const rows=L.map(([k,u])=>{const f=u.id==='_'?null:byId(u.id),t=qg(u.g).t,v=f?iv(f):gvA(u.g,t,Math.max(0,per[u.g].N-per[u.g].sum)),n=u.half/2;kc+=v.k*n;
   return `<div class="it"><div><b>${GR[u.g].i} ${esc(f?(VEGS[f.id]&&f.g==='veg'?vegLbl(f.id):f.name):'حصة '+GR[u.g].n+' بدون صنف محدد')}</b> <span class="bd">${n} حصة</span><small>${f&&isC(f)?'التركيب: '+esc(cLabel(f,n))+'<br>':''}${R(v.k*n)} سعرة · كارب ${fm(v.c*n)} · بروتين ${fm(v.p*n)} · دهون ${fm(v.f*n)}</small></div><select class="mvs asg" data-g="${u.g}" data-i="${u.id}"><option value="">وزّعي على…</option>${MEALS.map(([x,nm],j)=>`<option value="${j}">${nm}</option>`).join('')}</select></div>`}).join('');
  return `<div class="card"><h2>ما لم يُوزَّع على الوجبات</h2>${L.length?rows+`<div class="warn">حصص محسوبة ضمن إجماليك اليومي (${R(kc)} سعرة) لكنها لم تُوضع في وجبة بعد؛ وزّعيها على وجبة أو اضغطي «إعادة التوزيع التلقائي».</div>`:'<div class="qres" style="margin:0"><b>✓ كل الحصص موزَّعة على الوجبات</b><small>يمكنك نقل الحصص بين الوجبات فقط؛ العدد الإجمالي يتحدد من الرئيسية.</small></div>'}</div>`}
+function mealSum(D){const rows=MEALS.map(([k,n,ic],i)=>{const m=D[i],names=[];
+  Object.entries(m.g).forEach(([g,x])=>{x.items.forEach(y=>{const f=y.f,nm=(VEGS[f.id]&&g==='veg')?vegLbl(f.id):f.name;if(nm&&names.indexOf(nm)<0)names.push(nm)});if(x.rest>0){const nm=GR[g].n+(GR[g].ty&&x.t&&!isGen(g,x.t)?' · '+tn(g,x.t):'');if(names.indexOf(nm)<0)names.push(nm)}});
+  return `<tr data-act="msel" data-i="${i}"${i===Math.min(mSel,MEALS.length-1)?' class="on"':''}><th><span>${ic}</span>${n}</th><td>${names.length?names.map(x=>`<i>${esc(x)}</i>`).join(''):'<em>—</em>'}</td></tr>`}).join('');
+ return `<div class="ms2"><div class="ms2h">جدول اليوم</div><table>${rows}</table></div>`}
+let mSel=0;
+function mealTiles(D,tk){return '<div class="mt2w">'+MEALS.map(([k,n,ic],i)=>{const m=D[i],p=tk?Math.round(m.k/tk*100):0;return `<button type="button" class="mt2${i===mSel?' on':''}" data-act="msel" data-i="${i}"><span class="mt2i">${ic}</span><b>${n}</b><span class="mt2k">${R(m.k)}</span><i class="mt2b"><u style="width:${p}%"></u></i><small>${p}%</small></button>`}).join('')+`<button type="button" class="mt2 mtall${mSel>=MEALS.length?' on':''}" data-act="msel" data-i="${MEALS.length}"><span class="mt2i">📋</span><b>الجدول الكلي</b><small>كل الوجبات في جدول واحد</small></button></div>`}
+function mrow2(g,id,name,sub,n,v,m,pl){const a=`data-g="${g}" data-i="${id}" data-m="${m}"`;
+ return `<div class="mi2"><div class="mi2t"><b>${GR[g].i} ${esc(name)}</b>${sub?`<small>${esc(sub)}</small>`:''}</div><div class="mi2m"><span><b>${R(v.k*n)}</b> سعرة</span><span>كارب ${fm(v.c*n)}</span><span>بروتين ${fm(v.p*n)}</span><span>دهون ${fm(v.f*n)}</span></div><div class="mi2c"><div class="q"><button data-act="mm" ${a} aria-label="إرجاع نصف حصة إلى غير الموزّع">−</button><b class="qn">${n}</b><button data-act="mp" ${a}${pl>0?'':' disabled style="opacity:.35"'} aria-label="أخذ نصف حصة من غير الموزّع">+</button></div><select class="mvs" ${a}><option value="">نقل إلى…</option>${MEALS.map(([k2,nm],j)=>j===m?'':`<option value="${j}">${nm}</option>`).join('')}</select><button class="del" data-act="md" ${a} aria-label="إرجاع إلى غير الموزّع">×</button></div></div>`}
 function pMeals(){
  if(!S.profile)return `<h1>الوجبات</h1>`+needP();
  const D=dist(),tk=D.reduce((a,m)=>a+m.k,0),{per}=totals(),over=Object.values(per).some(x=>x.over>0);
  if(!Object.values(per).some(x=>x.n>0))return `<h1>توزيع الوجبات</h1><div class="card" style="text-align:center"><p style="color:var(--mu);margin:0 0 12px">لم تحددي حصصاً بعد. حددي عدد حصص كل مجموعة من الرئيسية، ثم يظهر توزيعها هنا على الوجبات.</p><button data-act="nav" data-p="home">الذهاب إلى الرئيسية</button></div>`;
  return `<div class="hd2"><h1 style="margin:0">توزيع الوجبات</h1><button class="s" data-act="mauto">إعادة التوزيع التلقائي</button></div>
- <div class="qres" style="margin-top:10px"><small>يُقترح التوزيع تلقائياً من بدائلك وأصنافك، ويمكنك فقط نقل الحصص الموجودة بين الوجبات أو إرجاعها إلى «غير الموزّع»؛ أما عدد الحصص الإجمالي فيحدده قسم الرئيسية ولا يمكن زيادته من هنا. «إعادة التوزيع التلقائي» تعيدك للتوزيع المقترح.</small></div>
+ ${hintBox('meals',`يُقترح التوزيع تلقائياً من بدائلك وأصنافك، ويمكنك فقط نقل الحصص الموجودة بين الوجبات أو إرجاعها إلى «غير الموزّع»؛ أما عدد الحصص الإجمالي فيحدده قسم الرئيسية ولا يمكن زيادته من هنا. «إعادة التوزيع التلقائي» تعيدك للتوزيع المقترح.`)}
  ${over?'<div class="warn" style="margin-bottom:10px">بعض الأصناف تتجاوز حصص مجموعتها المحددة؛ الزيادة محسوبة في المجاميع.</div>':''}`
- +undist(D,per)+MEALS.map(([k,n,ic],i)=>{const m=D[i];let rows='';
+ +mealTiles(D,tk)+(mSel>=MEALS.length?mealSumCard(D):(()=>{const i=Math.min(mSel,MEALS.length-1),[k,n,ic]=MEALS[i],m=D[i];let rows='';
   Object.entries(m.g).forEach(([g,x])=>{
-   x.items.forEach(y=>rows+=mrow(g,y.f.id,(VEGS[y.f.id]&&g==='veg')?vegLbl(y.f.id):y.f.name,(g==='free'&&!isC(y.f))?'('+fd(y.f.d)+' • '+nf(y.n)+' حصة) — '+R(iv(y.f).k*y.n)+' سعرة • '+fm(iv(y.f).c*y.n)+' كارب غم • '+fm(iv(y.f).p*y.n)+' بروتين غم • '+fm(iv(y.f).f*y.n)+' دهون غم':(VEGS[y.f.id]&&g==='veg')?'('+fd(y.f.d)+' • '+nf(y.n)+' حصة) — '+R(iv(y.f).k*y.n)+' سعرة • '+fm(iv(y.f).c*y.n)+' كارب غم • '+fm(iv(y.f).p*y.n)+' بروتين غم • '+fm(iv(y.f).f*y.n)+' دهون غم':isC(y.f)?'التركيب: '+cLabel(y.f,y.n):tot(y.f.d,y.n)+' (الحصة = '+fd(y.f.d)+')'+(y.f.t?' · '+tn(g,y.f.t):''),y.n,iv(y.f),i,(D.un[g+'|'+y.f.id]||{half:0}).half));
-   if(x.rest>0)rows+=mrow(g,'_','حصة '+GR[g].n+' بدون صنف محدد',GR[g].ty?tn(g,x.t):'',x.rest,gvA(g,x.t,Math.max(0,per[g].N-per[g].sum)),i,(D.un[g+'|_']||{half:0}).half)});
-  return `<div class="card"><div class="hd2"><b style="font-size:17px">${ic} ${n}</b><span class="mk">${R(m.k)} سعرة${tk?' · '+R(m.k/tk*100)+'%':''}</span></div>
-  <div class="mm"><span>كارب <b>${R(m.c)}</b></span><span>بروتين <b>${R(m.p)}</b></span><span>دهون <b>${R(m.f)}</b></span><span>حصص <b>${+m.n.toFixed(2)}</b></span></div>
-  ${rows?`<div class="tw"><table class="tbl mt"><tr><th>الصنف</th><th>الحصص</th><th>سعرات</th><th>كارب</th><th>بروتين</th><th>دهون</th><th>إجراءات</th></tr>${rows}</table></div>`:'<div style="color:var(--mu);font-size:13px;padding:6px 0">لا شيء في هذه الوجبة بعد.</div>'}</div>`}).join('');
+   x.items.forEach(y=>rows+=mrow2(g,y.f.id,(VEGS[y.f.id]&&g==='veg')?vegLbl(y.f.id):y.f.name,(g==='free'&&!isC(y.f))?'('+fd(y.f.d)+' • '+nf(y.n)+' حصة) — '+R(iv(y.f).k*y.n)+' سعرة • '+fm(iv(y.f).c*y.n)+' كارب غم • '+fm(iv(y.f).p*y.n)+' بروتين غم • '+fm(iv(y.f).f*y.n)+' دهون غم':((VEGS[y.f.id]||isVv(y.f))&&g==='veg')?'('+vegSz(y.f,y.n)+' • '+nf(y.n)+' حصة) — '+R(iv(y.f).k*y.n)+' سعرة • '+fm(iv(y.f).c*y.n)+' كارب غم • '+fm(iv(y.f).p*y.n)+' بروتين غم • '+fm(iv(y.f).f*y.n)+' دهون غم':isC(y.f)?'التركيب: '+cLabel(y.f,y.n):tot(y.f.d,y.n)+' (الحصة = '+fd(y.f.d)+')'+(y.f.t?' · '+tn(g,y.f.t):''),y.n,iv(y.f),i,(D.un[g+'|'+y.f.id]||{half:0}).half));
+   if(x.rest>0)rows+=mrow2(g,'_','حصة '+GR[g].n+' بدون صنف محدد',GR[g].ty?tn(g,x.t):'',x.rest,gvA(g,x.t,Math.max(0,per[g].N-per[g].sum)),i,(D.un[g+'|_']||{half:0}).half)});
+  return `<div class="mc2"><div class="mc2h"><div class="mc2n"><span class="mc2i">${ic}</span><div><b>${n}</b><small>${rows?'الأصناف والحصص في هذه الوجبة':'لا شيء في هذه الوجبة بعد'}</small></div></div><div class="mc2k"><b>${R(m.k)}</b><small>سعرة${tk?' · '+R(m.k/tk*100)+'%':''}</small></div></div>
+  <div class="mc2m"><span class="c1">كارب <b>${R(m.c)}</b></span><span class="c2">بروتين <b>${R(m.p)}</b></span><span class="c3">دهون <b>${R(m.f)}</b></span><span class="c4">حصص <b>${+m.n.toFixed(2)}</b></span></div>
+  ${rows?`<div class="mc2l">${rows}</div>`:'<div class="mc2e">انقلي حصصاً إلى هذه الوجبة من الوجبات الأخرى أو من «غير الموزّع».</div>'}</div>`})()+mealSum(D))+undist(D,per);
 }
 document.addEventListener('change',e=>{const t=e.target;if(!t.classList.contains('mvs')||t.value==='')return;const g=t.dataset.g,i=t.dataset.i,to=+t.value;
  if(t.classList.contains('asg')){shift(g,i,-1,to,1e9)}else{shift(g,i,+t.dataset.m,to,1e9)}save();rr()});
@@ -1469,6 +1514,10 @@ function cDetail(c){const w=cWt(c),g=cGoal(c),pc=cPct(c,w),L=c.fu,last=cLast(c),
  <label class="f">ملاحظات (الالتزام بالحصص، التعديلات المقترحة)<textarea id="fu-n" rows="3" maxlength="500" style="width:100%"></textarea></label>
  <div class="err" id="fu-e"></div><div class="acts"><button data-act="cfu" data-id="${c.id}">حفظ المتابعة</button></div>
  ${L.length?`<button class="r full" style="margin-top:8px" data-act="cfudel" data-id="${c.id}">حذف آخر متابعة</button>`:''}</div>`}
+function mealNames(m){const names=[];Object.entries(m.g).forEach(([g,x])=>{x.items.forEach(y=>{const f=y.f,nm=(VEGS[f.id]&&g==='veg')?vegLbl(f.id):f.name;if(nm&&names.indexOf(nm)<0)names.push(nm)});if(x.rest>0){const nm=GR[g].n+(GR[g].ty&&x.t&&!isGen(g,x.t)?' · '+tn(g,x.t):'');if(names.indexOf(nm)<0)names.push(nm)}});return names}
+function mealSumCard(D){const T=D.reduce((a,m)=>({k:a.k+m.k,c:a.c+m.c,p:a.p+m.p,f:a.f+m.f}),{k:0,c:0,p:0,f:0});
+ const rows=MEALS.map(([k,n,ic],i)=>{const m=D[i],nm=mealNames(m);return `<tr class="mh2"><td class="mn"><b>${ic} ${n}</b></td><td>${R(m.c)}</td><td>${R(m.p)}</td><td>${R(m.f)}</td><td class="kcal">${R(m.k)}</td></tr><tr class="mi3"><td colspan="5">${nm.length?nm.map(x=>'<span class="ni">'+esc(x)+'</span>').join(' <u>•</u> '):'لا أصناف'}</td></tr>`}).join('');
+ return `<div class="card"><div class="hd2"><h2 style="margin:0">الجدول الكلي</h2></div><div class="hint">كل وجبة وأصنافها وقيمها — للعرض فقط.</div><div class="tw"><table class="tbl sum mtb"><tr><th>الوجبة</th><th>كارب</th><th>بروتين</th><th>دهون</th><th>سعرات</th></tr>${rows}<tr class="tt"><td>المجموع</td><td>${R(T.c)}</td><td>${R(T.p)}</td><td>${R(T.f)}</td><td>${R(T.k)}</td></tr></table></div></div>`}
 function pSum(){
  if(!S.profile)return `<h1>الملخص</h1>`+needP();
  const t=targets(S.profile),{T,per}=totals();let ns=0;const ks=Object.keys(GR);
@@ -1529,7 +1578,19 @@ function render(){
  if(page==='me'&&editing)qzRes();
  if(page==='me'&&!editing&&S.profile)mUpd('');
  lastTog=null;
+ chkFull();
 }
+let fullSnap=null,fullS=null;
+/* إشعار عند اكتمال حصص مجموعة (أو تجاوزها) بعد إضافة أصناف — لا يمنع الإضافة */
+function chkFull(){try{if(!S||!S.profile)return;if(S!==fullS){fullSnap=null;fullS=S}
+ const per=totals().per,cur={},msg=[];
+ Object.keys(GR).forEach(g=>{const x=per[g];if(!x)return;const sum=+(+x.sum).toFixed(2),N=+(+x.N).toFixed(2),p=fullSnap&&fullSnap[g];let cap=N;
+  if(p){cap=sum>p.N+.001?(p.cap||p.N):N;
+   if(sum>p.sum+.001&&p.cap>0){
+    if(p.sum<p.cap-.01&&Math.abs(sum-p.cap)<.01)msg.push('✅ اكتملت حصص '+GR[g].n+' ('+nf(sum)+' من '+nf(p.cap)+') — لا تزيدي عليها');
+    else if(sum>p.cap+.01)msg.push('⚠️ تجاوزتِ حصص '+GR[g].n+': '+nf(sum)+' من '+nf(p.cap))}}
+  cur[g]={sum,N,cap}});
+ fullSnap=cur;if(msg.length)toast(msg.join('\n'),4200)}catch(e){}}
 function arm(b,fn){if(b.dataset.a){fn();return}b.dataset.a=1;const o=b.textContent;b.textContent='اضغط مرة أخرى للتأكيد';setTimeout(()=>{if(b.isConnected){delete b.dataset.a;b.textContent=o}},3000)}
 document.addEventListener('input',e=>{
  if(e.target.id==='fq'){fq=e.target.value;fList()}
@@ -1596,14 +1657,20 @@ if(a==='delt')arm(b,()=>{const g=b.dataset.g,k=b.dataset.t,G=GR[g];if(b.dataset.
  else if(a==='mauto'){S.mv={};save();rr()}
  else if(a==='tog'){op[b.dataset.g]=!op[b.dataset.g];lastTog=op[b.dataset.g]?b.dataset.g:null;rr()}
  else if(a==='gty'){qg(b.dataset.g).t=b.dataset.t;save();rr()}
- else if(a==='qp'||a==='qm'){const q=qg(b.dataset.g);q.n=Math.max(0,+(q.n+(a==='qp'?.5:-.5)).toFixed(2));save();rr()}
+ else if(a==='qp'||a==='qm'){const q=qg(b.dataset.g);q.au=0;q.n=Math.max(0,+(q.n+(a==='qp'?.5:-.5)).toFixed(2));save();rr()}
  else if(a==='ip'||a==='im'){const e=ex(),id=b.dataset.id,v=Math.max(0,+((e.items[id]||0)+(a==='ip'?.5:-.5)).toFixed(2));if(v)e.items[id]=v;else delete e.items[id];save();rr()}
  else if(a==='irm'){delete ex().items[b.dataset.id];save();rr()}
  else if(a==='autod'){const t=targets(S.profile);if(!(t.k>0))return;const run=()=>{autoApply(t);rr()},has=Object.keys(GR).some(g=>qg(g).n>0)||Object.values(ex().items).some(n=>n>0);if(has)arm(b,run);else run()}
  else if(a==='autoh'){ex().sug=false;save();rr()}
  else if(a==='mact'){const g=b.dataset.g,p=$('#mac-'+g);if(!p)return;p.classList.toggle('hide');if(!p.classList.contains('hide'))macFill(g)}
  else if(a==='mdel'){S.mine=(S.mine||[]).filter(x=>x.id!==b.dataset.id);delete ex().items[b.dataset.id];save();fList()}
- else if(a==='iadd'){const g=b.dataset.g,s=$('#sel-'+g);if(s&&s.value){const n=+$('#sn-'+g).value||1,r=macAdd(g,s.value,n);if(r===null)return;if(r===false){if(String(s.value).indexOf('gen|')===0){const q0=qg(g);q0.n=+(q0.n+n).toFixed(2);save()}else addItem(s.value,n)}save();rr()}}
+ else if(a==='gpt'){const k=b.dataset.key;gpOpen[k]=!gpOpen[k];rr()}
+ else if(a==='gmv'){const ks=Object.keys(GR),i=ks.indexOf(b.dataset.g),j=i+(+b.dataset.d);if(i>=0&&j>=0&&j<ks.length){const t=ks[i];ks[i]=ks[j];ks[j]=t;A.cfg.order=ks;saveA();rebuildGR();rr()}}
+ else if(a==='msel'){mSel=+b.dataset.i||0;rr()}
+ else if(a==='selv'){selOpen(b.dataset.g)}
+ else if(a==='hint'){const k=b.dataset.k;hintOpen[k]=!hintOpen[k];rr()}
+ else if(a==='comp'){compOpen=!compOpen;rr()}
+ else if(a==='iadd'){const g=b.dataset.g,s=$('#sel-'+g);if(s&&s.value){let sid=s.value;if(g==='veg'){const f0=byId(sid);if(f0&&f0.d===VEGD)sid=mkVeg(f0)}const n=+$('#sn-'+g).value||1,r=macAdd(g,sid,n);if(r===null)return;if(r===false){if(String(sid).indexOf('gen|')===0){const q0=qg(g);q0.n=+(q0.n+n).toFixed(2);save()}else addItem(sid,n)}save();rr()}}
  else if(a==='fadd'){addItem(b.dataset.id,1);fList()}
  else if(a==='filt'){ff=b.dataset.k;render()}
  else if(a==='reset')arm(b,()=>{S.ex={items:{},q:{}};S.mv={};save();page='home';anim=true;render();scrollTo(0,0)});
@@ -1650,11 +1717,13 @@ if(a==='delt')arm(b,()=>{const g=b.dataset.g,k=b.dataset.t,G=GR[g];if(b.dataset.
    return r})}
 });
 async function admAct(fn){if(admBusy)return;admBusy=true;try{const r=await fn();if(r&&r.ok===false&&!r.silent){cloudSet('تعذّر التنفيذ: '+(ERRM[r.err]||r.err||''),0)}if(!r||r.ok!==false||!r.silent)await admRefresh()}catch(x){cloudSet('تعذّر الاتصال بالسحابة.',0)}finally{admBusy=false;if(page==='adm')rr()}}
-function fillTy(){const G=GR[$('#a-g').value];$('#a-tl').classList.toggle('hide',!G.ty);$('#a-ty').innerHTML=G.ty?Object.entries(G.ty).map(([k,a])=>`<option value="${k}">${a[0]}</option>`).join(''):''}
+function vLk(){const g=$('#a-g').value,f0=eid?byId(eid):null;return g==='veg'&&!(f0&&f0.d!==VEGD)}
+function vegLock(){const on=vLk(),lb=$('#a-d').closest('label');lb.style.display=on?'none':'';$('#a-pick').style.display=on?'none':'';$('#a-vn').style.display='none';if(on){$('#a-d').value=VEGD;$('#a-tl').classList.add('hide')}}
+function fillTy(){const G=GR[$('#a-g').value];$('#a-tl').classList.toggle('hide',!G.ty);$('#a-ty').innerHTML=G.ty?Object.entries(G.ty).map(([k,a])=>`<option value="${k}">${a[0]}</option>`).join(''):'';try{vegLock()}catch(e){}}
 function openAdd(id){eid=id||null;const f=id?byId(id):null;
  $('#a-g').innerHTML=Object.entries(GR).map(([k,G])=>`<option value="${k}">${G.n}</option>`).join('');
  $('#a-g').value=f?f.g:(ff!=='all'?ff:'starch');fillTy();if(f&&f.t)$('#a-ty').value=f.t;
- $('#a-n').value=f?f.name:'';$('#a-d').value=f?gm(f.d):'';['c','p','f'].forEach(k=>{$('#a-m'+k).value=f&&f.mac?fm(f.mac[k]):''});amCalc();rgFill(f);cmpFill(f);$('#a-e').textContent='';$('#a-t2').textContent=f?'تعديل الصنف':'إضافة صنف جديد';try{pkSync()}catch(e){}dOpen($('#dlg'))}
+ $('#a-n').value=f?f.name:'';$('#a-d').value=f?gm(f.d):'';['c','p','f'].forEach(k=>{$('#a-m'+k).value=f&&f.mac?fm(f.mac[k]):''});amCalc();rgFill(f);cmpFill(f);$('#a-e').textContent='';$('#a-t2').textContent=f?'تعديل الصنف':'إضافة صنف جديد';try{pkSync()}catch(e){}try{vegLock()}catch(e){}dOpen($('#dlg'))}
 function rgFill(f){const r=f&&f.rng,on=!!(r&&r.k);$('#a-rt').checked=on;[['a-kn','k',0],['a-kx','k',1],['a-pn','p',0],['a-px','p',1],['a-fn','f',0],['a-fx','f',1]].forEach(a=>{$('#'+a[0]).value=on&&r[a[1]]?r[a[1]][a[2]]:''});$('#a-rd').value=on&&r.def==='min'?'min':'mid';rgShow()}
 function rgShow(){const on=$('#a-rt').checked;$('#a-rg').classList.toggle('hide',!on);$('#a-fx2').classList.toggle('hide',on)}
 $('#a-rt').addEventListener('change',rgShow);
@@ -1670,9 +1739,9 @@ function amCalc(){const v=amVals(),e=$('#a-mk');if(v.every(x=>x===null)||v.some(
 ['a-mc','a-mp','a-mf'].forEach(i=>$('#'+i).addEventListener('input',amCalc));
 
 /* v63: واجهة تركيب الحصص في نموذج الصنف */
-let cmpS={},cmpMode='cmp';
+let cmpS={},cmpMode='cmp',cmpXA={},cmpXO={};
 const cmpMg={};
-function cmpRows(){const L=[];Object.keys(cmpMg).forEach(k=>delete cmpMg[k]);[['starch'],['veg'],['fruit'],['milk'],['meat'],['fat']].forEach(([g])=>{if(!GR[g])return;const G=GR[g];if(G.ty){const ks=Object.keys(G.ty).filter(k=>k!=='base');if(g==='meat')ks.unshift('vl');
+function cmpRows(){const L=[];Object.keys(cmpMg).forEach(k=>delete cmpMg[k]);[['starch'],['veg'],['fruit'],['milk'],['meat'],['fat']].forEach(([g])=>{if(!GR[g])return;const G=GR[g];if(g==='starch'){L.push([g,'']);return}if(G.ty){const ks=Object.keys(G.ty).filter(k=>k!=='base');if(g==='meat')ks.unshift('vl');
   /* أنواع بقيم متطابقة تُدمج في صف واحد باسم المجموعة؛ المختلفة (مثل الحليب واللحوم) تبقى منفصلة */
   const cl={};ks.forEach(t=>{const v=cV(g,t),k=[v.k,v.c,v.p,v.f].map(x=>(+x).toFixed(1)).join('|');(cl[k]=cl[k]||[]).push(t)});
   const seen={};ks.forEach(t=>{const v=cV(g,t),k=[v.k,v.c,v.p,v.f].map(x=>(+x).toFixed(1)).join('|'),c=cl[k];if(c.length>1){c.forEach(x=>cmpMg[g+'|'+x]=c[0]);if(seen[k])return;seen[k]=1;L.push([g,c[0],1])}else L.push([g,t])});
@@ -1680,26 +1749,32 @@ function cmpRows(){const L=[];Object.keys(cmpMg).forEach(k=>delete cmpMg[k]);[['
 const cmpKey=(g,t)=>cmpMg[g+'|'+t]?g+'|'+cmpMg[g+'|'+t]:g+'|'+t;
 function cmpName(g,t,mg){if(g==='oth')return'كارب أخرى (سكريات/حلويات/غيرها)';if(g==='meat'&&t==='vl')return'اللحوم — قليلة جداً الدهون';return GR[g].n+(!mg&&t&&GR[g].ty&&GR[g].ty[t]?' — '+GR[g].ty[t][0]:'')}
 function cmpShort(g,t,mg){if(g==='oth')return'ك. أخرى';if(g==='meat')return cCode(g,t);if(g==='milk')return 'ح · '+(GR.milk.ty&&GR.milk.ty[t]?GR.milk.ty[t][0]:'');return cCode(g,t)+' '+GR[g].n}
+function xaRow(k){const a=cmpXA[k]||{},has=a.c||a.p||a.f;if(!cmpXO[k]&&!has)return `<div class="oxl"><button type="button" class="oxb" data-xo="${k}">+ جرامات إضافية لهذا المكوّن</button></div>`;
+ const fl=(f,n)=>`<label>${n}<input type="number" inputmode="decimal" step="0.5" min="0" placeholder="0" data-xk="${k}" data-xf="${f}" value="${a[f]?a[f]:''}"></label>`;
+ return `<div class="oex"><span>جرامات إضافية (غم) تُضاف على هذا المكوّن:</span>${fl('c','كارب')}${fl('p','بروتين')}${fl('f','دهون')}</div>`}
 function cmpDraw(){const e=$('#a-crows');if(!e)return;const rows=cmpRows(),on=rows.filter(([g,t])=>(+cmpS[g+'|'+t]||0)>0);
- const row=([g,t,mg])=>{const k=g+'|'+t,n=+cmpS[k]||0,v=cV(g,t);return `<div class="xcr on"><div class="xcn"><b>${esc(g==='milk'?'ح':cCode(g,t))}</b>${esc(cmpName(g,t,mg))}<small>${R(v.k)} سعرة • ${fm(v.c)} ك • ${fm(v.p)} ب • ${fm(v.f)} د (للحصة)</small></div><div class="xcq"><button type="button" data-d="-.5" data-k="${k}" aria-label="إنقاص نصف حصة">−</button><b class="xcv" dir="ltr">${nf(n)}</b><button type="button" data-d=".5" data-k="${k}" aria-label="زيادة نصف حصة">+</button></div></div>`};
+ const row=([g,t,mg])=>{const k=g+'|'+t,n=+cmpS[k]||0,v=cV(g,t);return `<div class="xcr on"><div class="xcn"><b>${esc(g==='milk'?'ح':cCode(g,t))}</b>${esc(cmpName(g,t,mg))}<small>${R(v.k)} سعرة • ${fm(v.c)} ك • ${fm(v.p)} ب • ${fm(v.f)} د (للحصة)</small></div><div class="xcq"><button type="button" data-d="-.5" data-k="${k}" aria-label="إنقاص نصف حصة">−</button><b class="xcv" dir="ltr">${nf(n)}</b><button type="button" data-d=".5" data-k="${k}" aria-label="زيادة نصف حصة">+</button></div></div>${xaRow(k)}`};
  e.innerHTML=(on.length?on.map(row).join(''):'<div class="mh" style="margin:4px 0 8px">لم تُضف مكوّنات بعد. اختاري من الأزرار أدناه.</div>')+'<div class="cadj" style="margin-top:6px"><div class="f">إضافة حصة من:</div><div class="xch">'+rows.map(([g,t,mg])=>`<button type="button" class="xchip${(+cmpS[g+'|'+t]||0)>0?' on':''}" data-k="${g}|${t}" data-d="1">+ ${esc(cmpShort(g,t,mg))}</button>`).join('')+'</div></div>';cmpPrev()}
-function cmpAdj(){const n=i=>{const v=$('#'+i).value;return v===''||isNaN(+v)?0:+v};return{c:n('a-xc'),p:n('a-xp'),f:n('a-xf')}}
+function cmpXs(){const o={};Object.keys(cmpXA).forEach(k=>{if(!(+cmpS[k]>0))return;const a=cmpXA[k],r={c:+a.c||0,p:+a.p||0,f:+a.f||0};if(r.c||r.p||r.f)o[k]=r});return o}
+function cmpAdj(){const n=i=>{const v=$('#'+i).value;return v===''||isNaN(+v)?0:+v};const t={c:n('a-xc'),p:n('a-xp'),f:n('a-xf')};Object.values(cmpXs()).forEach(r=>{t.c+=r.c;t.p+=r.p;t.f+=r.f});return{c:+t.c.toFixed(2),p:+t.p.toFixed(2),f:+t.f.toFixed(2)}}
 function cmpX(){return cmpRows().map(([g,t])=>[g,t,+cmpS[g+'|'+t]||0]).filter(a=>a[2]>0)}
-function cmpPrev(){const e=$('#a-cpv');if(!e)return;const x=cmpX(),a=cmpAdj();if(!x.length&&!a.c&&!a.p&&!a.f){e.textContent='';return}const f={mac:{x,adj:a}},v=cIv(f);e.innerHTML='<b>'+R(v.k)+' سعرة</b> للحصة الواحدة • كارب <b>'+fm(v.c)+'</b> • بروتين <b>'+fm(v.p)+'</b> • دهون <b>'+fm(v.f)+'</b> غم<br>التركيب: '+esc(cLabel(f))}
+function cmpPrev(){const e=$('#a-cpv');if(!e)return;const x=cmpX(),a=cmpAdj();if(!x.length&&!a.c&&!a.p&&!a.f){e.textContent='';return}const f={mac:{x,adj:a}},v=cIv(f);e.innerHTML='<b>'+fm(v.k)+' سعرة</b> للحصة الواحدة • كارب <b>'+fm(v.c)+'</b> • بروتين <b>'+fm(v.p)+'</b> • دهون <b>'+fm(v.f)+'</b> غم<br>التركيب: '+esc(cLabel(f))}
 function cmpMd(m){cmpMode=m;document.querySelectorAll('#a-mode button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));$('#a-cmp').classList.toggle('hide',m!=='cmp');$('#a-man').classList.toggle('hide',m!=='man')}
-function cmpFill(f){cmpS={};const xs=isC(f)?cX(f):[];cmpRows();xs.forEach(([g,t,n])=>{const k=cmpKey(g,t);cmpS[k]=(+cmpS[k]||0)+(+n)});const a=isC(f)?cAdj(f):{c:0,p:0,f:0};['c','p','f'].forEach(k=>{$('#a-x'+k).value=a[k]?a[k]:''});cmpMd(f&&f.mac&&!isC(f)?'man':'cmp');cmpDraw()}
+function cmpFill(f){cmpS={};const xs=isC(f)?cX(f):[];cmpRows();xs.forEach(([g,t,n])=>{const k=cmpKey(g,t);cmpS[k]=(+cmpS[k]||0)+(+n)});cmpXA={};cmpXO={};const a=isC(f)?Object.assign({},cAdj(f)):{c:0,p:0,f:0};if(isC(f)&&f.mac.xa)Object.keys(f.mac.xa).forEach(k=>{const r=f.mac.xa[k];cmpXA[k]={c:+r.c||0,p:+r.p||0,f:+r.f||0};['c','p','f'].forEach(q=>{a[q]=+(a[q]-cmpXA[k][q]).toFixed(2)})});['c','p','f'].forEach(k=>{$('#a-x'+k).value=a[k]>0?a[k]:''});cmpMd(f&&f.mac&&!isC(f)?'man':'cmp');cmpDraw()}
 document.addEventListener('click',e=>{const b=e.target.closest('#a-mode button');if(b){e.preventDefault();cmpMd(b.dataset.m);return}
  const d=e.target.closest('#a-crows button[data-k]');if(d){e.preventDefault();const k=d.dataset.k,v=Math.max(0,Math.min(20,+((+cmpS[k]||0)+(+d.dataset.d)).toFixed(2)));if(v>0)cmpS[k]=v;else delete cmpS[k];cmpDraw()}});
 ['a-xc','a-xp','a-xf'].forEach(i=>$('#'+i).addEventListener('input',cmpPrev));
-$('#a-g').onchange=fillTy;$('#a-no').onclick=()=>dClose($('#dlg'));
+document.addEventListener('input',e=>{const t=e.target.closest&&e.target.closest('.oex input[data-xk]');if(t){const k=t.dataset.xk;(cmpXA[k]=cmpXA[k]||{})[t.dataset.xf]=t.value===''||isNaN(+t.value)?0:Math.max(0,+t.value);cmpPrev()}});
+document.addEventListener('click',e=>{const b=e.target.closest('#a-crows .oxb');if(b){e.preventDefault();cmpXO[b.dataset.xo]=1;cmpDraw()}});
+$('#a-g').onchange=fillTy;$('#a-ty').onchange=vegLock;$('#a-no').onclick=()=>dClose($('#dlg'));
 $('#a-ok').onclick=()=>{if(!can('foods')){dClose($('#dlg'));return}
  const n=$('#a-n').value.trim(),d=$('#a-d').value.trim(),g=$('#a-g').value;
  if(!n||!d){$('#a-e').textContent='اكتب اسم الصنف ووصف الحصة.';return}
- {const nz=x=>String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s()\u200f\u200e]+/g,'').toLowerCase(),t0=GR[g].ty?$('#a-ty').value:'',dup=all().find(x=>x.id!==eid&&x.g===g&&(x.t||'')===t0&&nz(x.name)===nz(n)&&nz(gm(x.d))===nz(d));
+ {const nz=x=>String(x||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\s()\u200f\u200e]+/g,'').toLowerCase(),t0=GR[g].ty&&!vLk()?$('#a-ty').value:'',dup=all().find(x=>x.id!==eid&&x.g===g&&(x.t||'')===t0&&nz(x.name)===nz(n)&&nz(gm(x.d))===nz(d));
   if(dup){$('#a-e').textContent='هذا الصنف موجود مسبقاً بنفس المجموعة ونفس حجم الحصة: «'+dup.name+'» ('+gm(dup.d)+'). لا حاجة لإضافته مرة ثانية.';try{toast('الصنف موجود مسبقاً')}catch(e){}return}}
- const o={id:eid||'c'+Date.now(),g,t:GR[g].ty?$('#a-ty').value:'',name:n,d,custom:true},mv=amVals();
+ const o={id:eid||'c'+Date.now(),g,t:GR[g].ty&&!vLk()?$('#a-ty').value:'',name:n,d,custom:true},mv=amVals();
 if($('#a-rt').checked){const rg=rgRead();if(rg.e){$('#a-e').textContent=rg.e;return}o.rng=rg.r}
- else if(cmpMode==='cmp'){const x=cmpX(),a=cmpAdj();if(x.length||a.c||a.p||a.f){const v=cIv({mac:{x,adj:a}}),m={c:v.c,p:v.p,f:v.f,x:x.map(r=>r.slice())};if(a.c||a.p||a.f)m.adj={c:+a.c.toFixed(2),p:+a.p.toFixed(2),f:+a.f.toFixed(2)};o.mac=m}}
+ else if(cmpMode==='cmp'){const x=cmpX(),a=cmpAdj();if(x.length||a.c||a.p||a.f){const v=cIv({mac:{x,adj:a}}),m={c:v.c,p:v.p,f:v.f,x:x.map(r=>r.slice())};if(a.c||a.p||a.f)m.adj={c:+a.c.toFixed(2),p:+a.p.toFixed(2),f:+a.f.toFixed(2)};{const xs=cmpXs();if(Object.keys(xs).length)m.xa=xs}o.mac=m}}
  else if(mv.some(x=>x!==null)){if(mv.some(x=>x!==null&&!(x>=0))){$('#a-e').textContent='أدخلي قيماً صحيحة (0 أو أكبر) للكارب والبروتين والدهون.';return}o.mac={c:+(mv[0]||0).toFixed(2),p:+(mv[1]||0).toFixed(2),f:+(mv[2]||0).toFixed(2)}}
  A.foods=(A.foods||[]).filter(x=>x.id!==o.id);A.foods.push(o);A.hidden=(A.hidden||[]).filter(x=>x!==o.id);saveA();dClose($('#dlg'));render();
 };
@@ -1741,6 +1816,8 @@ function csOpen(sel){
 function csClose(){const o=$('#csov');if(o)o.remove()}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#csov')){e.stopPropagation();e.preventDefault();csClose()}},true);
 new MutationObserver(()=>csAll()).observe(document.body,{childList:true,subtree:true});
+function opgFix(){document.querySelectorAll('.opg').forEach(c=>{if(c._fx)return;c._fx=1;const ov=c.scrollWidth>c.clientWidth+2;c.classList.toggle('ov',ov);const h=c.nextElementSibling;if(h&&h.classList.contains('opgh'))h.classList.toggle('on',ov);const b=c.querySelector('button.on');if(!b)return;const r=b.getBoundingClientRect(),cr=c.getBoundingClientRect();c.scrollLeft+=(r.left+r.width/2)-(cr.left+cr.width/2)})}
+new MutationObserver(()=>opgFix()).observe(document.body,{childList:true,subtree:true});
 document.addEventListener('change',e=>{if(e.target.tagName==='SELECT')csEnh(e.target)},true);
 csAll();
 </script>
@@ -1754,22 +1831,28 @@ fix(document);new MutationObserver(m=>m.forEach(x=>x.addedNodes.forEach(n=>{if(n
 (function(){
 const U=['⅛ كوب','¼ كوب','⅓ كوب','½ كوب','⅔ كوب','¾ كوب','1 كوب','1½ كوب','2 كوب','1 ملعقة صغيرة','1 ملعقة كبيرة','2 ملعقة كبيرة','3 ملاعق كبيرة'];
 const G=['5 غم','10 غم','15 غم','20 غم','25 غم','30 غم','40 غم','45 غم','50 غم','60 غم','75 غم','80 غم','90 غم','100 غم','120 غم','150 غم'];
+const P=['½ حبة','1 حبة','1½ حبة','2 حبة','3 حبة','4 حبة','5 حبة','6 حبة'],SZ=['صغيرة','متوسطة','كبيرة'];
 const box=document.getElementById('a-pick'),inp=document.getElementById('a-d');if(!box||!inp)return;
-const bx={u:box.querySelector('[data-g=u]'),g:box.querySelector('[data-g=g]')},bt={u:box.querySelector('[data-t=u]'),g:box.querySelector('[data-t=g]')};
-const DEF={u:'اختاري كوباً أو ملعقة',g:'اختاري الغرامات'};
+const K=['u','g','p','s'],bx={},bt={};K.forEach(k=>{bx[k]=box.querySelector('[data-g='+k+']');bt[k]=box.querySelector('[data-t='+k+']')});
+const DEF={u:'اختاري كوباً أو ملعقة',g:'اختاري الغرامات',p:'اختاري عدد الحبات',s:'الحجم (صغيرة / متوسطة / كبيرة)'};
 const mk=a=>a.map(v=>'<button type="button" class="chp" data-v="'+v+'">'+v+'</button>').join('');
-bx.u.innerHTML=mk(U);bx.g.innerHTML=mk(G);
-function close(){['u','g'].forEach(k=>{bx[k].classList.remove('open');bt[k].classList.remove('open')})}
-window.pkSync=function(){const parts=inp.value.split('/').map(x=>gm(x.trim().replace(/\s+/g,' '))).filter(Boolean);
- ['u','g'].forEach(k=>{let sel=null;bx[k].querySelectorAll('.chp').forEach(b=>{const on=parts.includes(b.dataset.v);b.classList.toggle('on',on);if(on)sel=b.dataset.v});
+bx.u.innerHTML=mk(U);bx.g.innerHTML=mk(G);bx.p.innerHTML=mk(P);bx.s.innerHTML=mk(SZ);
+function close(){K.forEach(k=>{bx[k].classList.remove('open');bt[k].classList.remove('open')})}
+const PRE=/^(.*?حبة)(?:\s+(صغيرة|متوسطة|كبيرة))?$/;
+function parse(){const parts=inp.value.split('/').map(x=>gm(x.trim().replace(/\s+/g,' '))).filter(Boolean),o={u:null,g:null,p:null,s:null};
+ parts.forEach(x=>{if(U.includes(x))o.u=x;else if(G.includes(x))o.g=x;else{const m=PRE.exec(x);if(m){o.p=m[1];o.s=m[2]||null}}});return o}
+window.pkSync=function(){const o=parse();
+ K.forEach(k=>{const sel=o[k];bx[k].querySelectorAll('.chp').forEach(b=>b.classList.toggle('on',b.dataset.v===sel));
   bt[k].classList.toggle('has',!!sel);bt[k].firstChild.textContent=sel||DEF[k]})};
+function build(o){const pc=o.p?o.p+(o.s?' '+o.s:''):'';return [pc,o.u,o.g].filter(Boolean).join(' / ')}
 box.addEventListener('click',e=>{
  const t=e.target.closest('.msel');
  if(t){e.preventDefault();e.stopPropagation();const k=t.dataset.t,was=bx[k].classList.contains('open');close();if(!was){bx[k].classList.add('open');t.classList.add('open')}return}
  const b=e.target.closest('.chp');if(!b)return;e.preventDefault();e.stopPropagation();
- const k=b.parentNode.dataset.g,was=b.classList.contains('on');bx[k].querySelectorAll('.chp').forEach(x=>x.classList.remove('on'));if(!was)b.classList.add('on');
- const u=bx.u.querySelector('.on'),g=bx.g.querySelector('.on');
- inp.value=[u&&u.dataset.v,g&&g.dataset.v].filter(Boolean).join(' / ');pkSync();close()});
+ const k=b.parentNode.dataset.g,o=parse(),was=o[k]===b.dataset.v;o[k]=was?null:b.dataset.v;
+ if(k==='s'&&o.s&&!o.p)o.p='1 حبة';
+ if(k==='p'&&!o.p)o.s=null;
+ inp.value=build(o);pkSync();close()});
 inp.addEventListener('input',()=>pkSync());
 const dl=document.getElementById('dlg');if(dl)dl.addEventListener('close',close);
 })();
